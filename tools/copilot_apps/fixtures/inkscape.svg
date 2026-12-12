@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="160" height="120" viewBox="0 0 160 120">
+  <rect id="background" width="160" height="120" fill="white"/>
+  <rect id="blue-rectangle" x="20" y="25" width="90" height="60" rx="8" fill="#186ee1"/>
+  <circle id="orange-circle" cx="116" cy="76" r="22" fill="#f08020"/>
+</svg>

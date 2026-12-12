@@ -1,0 +1,15 @@
+{
+  "servers": {
+    "creative-inkscape": {
+      "type": "stdio",
+      "command": "python3",
+      "args": [
+        "${workspaceFolder}/tools/copilot_apps/bridge.py",
+        "--app",
+        "inkscape",
+        "--workspace",
+        "${workspaceFolder}"
+      ]
+    }
+  }
+}

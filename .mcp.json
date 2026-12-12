@@ -1,0 +1,18 @@
+{
+  "mcpServers": {
+    "creative-inkscape": {
+      "type": "stdio",
+      "command": "python",
+      "args": [
+        "tools/copilot_apps/bridge.py",
+        "--app",
+        "inkscape",
+        "--workspace",
+        "."
+      ],
+      "tools": [
+        "*"
+      ]
+    }
+  }
+}

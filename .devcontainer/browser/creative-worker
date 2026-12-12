@@ -1,0 +1,5 @@
+#!/usr/bin/with-contenv bash
+set -eu
+cd /workspace
+export HOME=/config
+exec s6-setuidgid abc python3 /workspace/tools/copilot_apps/native.py --worker inkscape --workspace /workspace
