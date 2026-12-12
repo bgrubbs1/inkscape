@@ -1,0 +1,70 @@
+{
+  "verified_date": "2026-12-12",
+  "scope": "observed native and actual official Copilot checks; synthetic data only",
+  "transport_tests": {
+    "passed": 4
+  },
+  "compose_config": "PASS",
+  "pages": "built and HTTP 200; static launcher only",
+  "application": {
+    "app": "inkscape",
+    "branch": "site-copilot-upstream",
+    "native_acceptance": "PASS",
+    "native_tools": 23,
+    "native_receipt": "/workspace/.creative-runs/upstream-eab0c017bd9e4bb186323d40b19b6e60/receipt.json",
+    "native_workflow": [
+      "server_info selftest",
+      "native union of two SVG objects",
+      "XML check of single resulting path",
+      "native PNG export",
+      "MCP PNG return",
+      "check 160x120 PNG dimensions and file hashes"
+    ],
+    "browser_gui": "Inkscape native UI visible through private GitHub port",
+    "copilot": {
+      "state": "PASS",
+      "source_path_note": "Model substituted a character in the long generated run path; cancelled repeated failed reads and supplied a verified short synthetic source copy at .creative-runs/copilot-source.svg.",
+      "guidance_fix": "Moved path-limited guidance to .github/copilot-instructions.md and added explicit color-edit tool guidance. Fresh session edit/export and independent artifact checks passed.",
+      "client": "official VS Code Codespaces Chat",
+      "mode": "Copilot Fusion Standard",
+      "tools": [
+        "server_info",
+        "object_style",
+        "export_preview",
+        "svg_analyze",
+        "svg_validate",
+        "document_edit"
+      ],
+      "verified_outputs": [
+        ".creative-runs/copilot-inkscape-color.svg",
+        ".creative-runs/copilot-inkscape-color.png"
+      ],
+      "verified_fill": "#ffcc00",
+      "verified_png_dimensions": [
+        160,
+        120
+      ],
+      "geometry": "path data identical to original native union fixture",
+      "browser_reopen": "saved SVG opened in Inkscape 1.4.2 and displayed the expected yellow union shape",
+      "independent_check": "stdlib XML path-data equality, fill assertion and PNG IHDR dimensions all passed",
+      "permissions": "Manual permissions; Allow Once per scoped call. Unrequested earlier clone was not allowed.",
+      "readback": {
+        "state": "PASS",
+        "method": "Copilot ran approved read-only Python on the two outputs after MCP edit/export",
+        "verified_path_id": "left",
+        "verified_fill": "#ffcc00",
+        "verified_png_dimensions": [
+          160,
+          120
+        ],
+        "final_reply": "Verified SVG path left has fill #ffcc00 from saved CSS; PNG 160 x 120 at requested 96 DPI"
+      }
+    },
+    "native_version": "1.4.2 (ebf0e940d0, 2025-05-08)"
+  },
+  "limits": [
+    "work-PC access not tested",
+    "heavy rendering and GPU performance not tested",
+    "Copilot outputs still require review"
+  ]
+}

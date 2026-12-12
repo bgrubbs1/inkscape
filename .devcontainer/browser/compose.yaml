@@ -1,0 +1,44 @@
+services:
+  desktop:
+    platform: linux/amd64
+    build:
+      context: ../..
+      dockerfile: .devcontainer/browser/inkscape-site.Dockerfile
+    ports:
+      - "127.0.0.1:3000:3000"
+    shm_size: "1gb"
+    cpus: 2
+    mem_limit: 4g
+    environment:
+      PUID: "1000"
+      PGID: "1000"
+      TZ: "Etc/UTC"
+      TITLE: "Inkscape browser studio"
+      AUTO_GPU: "false"
+      SELKIES_USE_CPU: "true|locked"
+      SELKIES_ENCODER: "h264enc,vp8enc,jpeg"
+      SELKIES_FRAMERATE: "30"
+      SELKIES_FILE_MANAGER_PATH: "/workspace"
+      SELKIES_FILE_TRANSFERS: "upload,download"
+      SELKIES_CLIPBOARD_SEAMLESS: "false|locked"
+      SELKIES_ENABLE_SHARING: "false|locked"
+      SELKIES_PELORUS: "false"
+      SELKIES_UI_SIDEBAR_SHOW_APPS: "false"
+    volumes:
+      - ../..:/workspace
+      - browser-profile:/config
+      - creative-ipc:/run/creative
+  workspace:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    command: sleep infinity
+    network_mode: service:desktop
+    depends_on:
+      - desktop
+    volumes:
+      - ../..:/workspace
+      - creative-ipc:/run/creative
+volumes:
+  browser-profile:
+  creative-ipc:
