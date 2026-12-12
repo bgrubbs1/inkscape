@@ -1,0 +1,36 @@
+services:
+  desktop:
+    image: lscr.io/linuxserver/inkscape:latest
+    ports:
+      - "127.0.0.1:3000:3000"
+    shm_size: "1gb"
+    cpus: 2
+    mem_limit: 4g
+    environment:
+      PUID: "1000"
+      PGID: "1000"
+      TZ: "Etc/UTC"
+      TITLE: "Inkscape browser workspace"
+      AUTO_GPU: "false"
+      SELKIES_USE_CPU: "true|locked"
+      SELKIES_FILE_MANAGER_PATH: "/workspace/.browser-projects"
+      SELKIES_FILE_TRANSFERS: "upload,download"
+      SELKIES_CLIPBOARD_SEAMLESS: "false|locked"
+      SELKIES_ENABLE_SHARING: "false|locked"
+      SELKIES_PELORUS: "false"
+      SELKIES_UI_SIDEBAR_SHOW_APPS: "false"
+    volumes:
+      - ../..:/workspace
+      - browser-profile:/config
+  workspace:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    command: sleep infinity
+    network_mode: service:desktop
+    depends_on:
+      - desktop
+    volumes:
+      - ../..:/workspace
+volumes:
+  browser-profile:
