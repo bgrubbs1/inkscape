@@ -1,5 +1,7 @@
 # Inkscape in a browser
 
+[Customize this app: website, AI rules, skills and project notes](customize/README.md)
+
 [Open your existing workspace](https://github.com/codespaces?repository_id=1493626210) · [Create another workspace](https://codespaces.new/bgrubbs1/inkscape/tree/browser-workspace?devcontainer_path=.devcontainer%2Fbrowser%2Fdevcontainer.json)
 
 This branch adds a browser environment to the upstream source fork. It runs the native Inkscape application using the maintained [LinuxServer streaming image](https://docs.linuxserver.io/images/docker-inkscape/). It does not compile this source checkout. Optional Copilot integration is documented in [COPILOT-WORKSPACE.md](COPILOT-WORKSPACE.md); it uses a separate repository-owned MCP bridge. The image supplies its own packaged version of Inkscape. The `latest` image tag can change; check the version shown by the application when starting a new environment.
