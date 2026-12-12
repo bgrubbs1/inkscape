@@ -1,0 +1,5 @@
+#!/usr/bin/with-contenv bash
+set -eu
+mkdir -p /run/creative
+chown abc:abc /run/creative
+chmod 700 /run/creative

@@ -1,0 +1,3040 @@
+[
+ {
+  "name": "about",
+  "scope": "app",
+  "kind": "none",
+  "ptype": "",
+  "file": "actions-tutorial.cpp",
+  "section": "Tutorial",
+  "desc": "Inkscape version, authors, license"
+ },
+ {
+  "name": "action-list",
+  "scope": "app",
+  "kind": "none",
+  "ptype": "",
+  "file": "actions-base.cpp",
+  "section": "Base",
+  "desc": "Print a list of actions and exit"
+ },
+ {
+  "name": "active-window-end",
+  "scope": "app",
+  "kind": "none",
+  "ptype": "",
+  "file": "actions-base.cpp",
+  "section": "Base",
+  "desc": "End execution in active window"
+ },
+ {
+  "name": "active-window-start",
+  "scope": "app",
+  "kind": "none",
+  "ptype": "",
+  "file": "actions-base.cpp",
+  "section": "Base",
+  "desc": "Start execution in active window"
+ },
+ {
+  "name": "clip-to-page",
+  "scope": "app",
+  "kind": "none",
+  "ptype": "",
+  "file": "actions-edit-document.cpp"
+ },
+ {
+  "name": "clone",
+  "scope": "app",
+  "kind": "none",
+  "ptype": "",
+  "file": "actions-edit.cpp",
+  "section": "Edit",
+  "desc": "Create a clone (a copy linked to the original) of selected object"
+ },
+ {
+  "name": "clone-link",
+  "scope": "app",
+  "kind": "none",
+  "ptype": "",
+  "file": "actions-edit.cpp",
+  "section": "Edit",
+  "desc": "Relink the selected clones to the object currently on the clipboard"
+ },
+ {
+  "name": "clone-link-lpe",
+  "scope": "app",
+  "kind": "none",
+  "ptype": "",
+  "file": "actions-edit.cpp",
+  "section": "Edit",
+  "desc": "Creates a new path, applies the Clone original LPE, and refers it to the selected path"
+ },
+ {
+  "name": "clone-unlink",
+  "scope": "app",
+  "kind": "none",
+  "ptype": "",
+  "file": "actions-edit.cpp",
+  "section": "Edit",
+  "desc": "Cut the selected clones' links to the originals, turning them into standalone objects"
+ },
+ {
+  "name": "clone-unlink-recursively",
+  "scope": "app",
+  "kind": "none",
+  "ptype": "",
+  "file": "actions-edit.cpp",
+  "section": "Edit",
+  "desc": "Unlink all clones in the selection, even if they are in groups."
+ },
+ {
+  "name": "convert-dpi-method",
+  "scope": "app",
+  "kind": "radio-s",
+  "ptype": "",
+  "file": "actions-base.cpp",
+  "section": "Import",
+  "desc": "Set DPI conversion method for legacy Inkscape files"
+ },
+ {
+  "name": "copy",
+  "scope": "app",
+  "kind": "none",
+  "ptype": "",
+  "file": "actions-edit.cpp",
+  "section": "Edit",
+  "desc": "Copy selection to clipboard"
+ },
+ {
+  "name": "create-guides-around-page",
+  "scope": "app",
+  "kind": "none",
+  "ptype": "",
+  "file": "actions-edit-document.cpp"
+ },
+ {
+  "name": "cut",
+  "scope": "app",
+  "kind": "none",
+  "ptype": "",
+  "file": "actions-edit.cpp",
+  "section": "Edit",
+  "desc": "Cut selection to clipboard"
+ },
+ {
+  "name": "debug-info",
+  "scope": "app",
+  "kind": "none",
+  "ptype": "",
+  "file": "actions-base.cpp",
+  "section": "Base",
+  "desc": "Print debugging information and exit"
+ },
+ {
+  "name": "delete",
+  "scope": "app",
+  "kind": "none",
+  "ptype": "",
+  "file": "actions-edit.cpp",
+  "section": "Edit",
+  "desc": "Delete selected items, nodes or text."
+ },
+ {
+  "name": "delete-all-guides",
+  "scope": "app",
+  "kind": "none",
+  "ptype": "",
+  "file": "actions-edit-document.cpp"
+ },
+ {
+  "name": "delete-selection",
+  "scope": "app",
+  "kind": "none",
+  "ptype": "",
+  "file": "actions-edit.cpp",
+  "section": "Edit",
+  "desc": "Delete selected items"
+ },
+ {
+  "name": "duplicate",
+  "scope": "app",
+  "kind": "none",
+  "ptype": "",
+  "file": "actions-edit.cpp",
+  "section": "Edit",
+  "desc": "Duplicate Selected Objects"
+ },
+ {
+  "name": "duplicate-transform",
+  "scope": "app",
+  "kind": "none",
+  "ptype": "",
+  "file": "actions-edit.cpp",
+  "section": "Edit",
+  "desc": "Duplicate selected objects and reapply last transformation"
+ },
+ {
+  "name": "edit-remove-filter",
+  "scope": "app",
+  "kind": "none",
+  "ptype": "",
+  "file": "actions-effect.cpp",
+  "section": "Filters",
+  "desc": "Remove any filters from selected objects"
+ },
+ {
+  "name": "element-a-open-link",
+  "scope": "app",
+  "kind": "none",
+  "ptype": "",
+  "file": "actions-element-a.cpp",
+  "section": "Anchor",
+  "desc": "Add an anchor to an object."
+ },
+ {
+  "name": "element-image-crop",
+  "scope": "app",
+  "kind": "none",
+  "ptype": "",
+  "file": "actions-element-image.cpp",
+  "section": "Image",
+  "desc": "Remove parts of the image outside the applied clipping area."
+ },
+ {
+  "name": "element-image-edit",
+  "scope": "app",
+  "kind": "none",
+  "ptype": "",
+  "file": "actions-element-image.cpp",
+  "section": "Image",
+  "desc": "Edit image externally (image must be selected and not embedded)."
+ },
+ {
+  "name": "export-area",
+  "scope": "app",
+  "kind": "param",
+  "ptype": "String",
+  "file": "actions-output.cpp",
+  "section": "Export",
+  "desc": "Set export area"
+ },
+ {
+  "name": "export-area-drawing",
+  "scope": "app",
+  "kind": "param",
+  "ptype": "Bool",
+  "file": "actions-output.cpp",
+  "section": "Export",
+  "desc": "Export drawing area"
+ },
+ {
+  "name": "export-area-page",
+  "scope": "app",
+  "kind": "param",
+  "ptype": "Bool",
+  "file": "actions-output.cpp",
+  "section": "Export",
+  "desc": "Export page area"
+ },
+ {
+  "name": "export-area-snap",
+  "scope": "app",
+  "kind": "param",
+  "ptype": "Bool",
+  "file": "actions-output.cpp",
+  "section": "Export",
+  "desc": "Snap export area to integer values"
+ },
+ {
+  "name": "export-background",
+  "scope": "app",
+  "kind": "param",
+  "ptype": "String",
+  "file": "actions-output.cpp",
+  "section": "Export",
+  "desc": "Include background color in exported file"
+ },
+ {
+  "name": "export-background-opacity",
+  "scope": "app",
+  "kind": "param",
+  "ptype": "Double",
+  "file": "actions-output.cpp",
+  "section": "Export",
+  "desc": "Include background opacity in exported file"
+ },
+ {
+  "name": "export-do",
+  "scope": "app",
+  "kind": "none",
+  "ptype": "",
+  "file": "actions-output.cpp",
+  "section": "Export",
+  "desc": "Do export"
+ },
+ {
+  "name": "export-dpi",
+  "scope": "app",
+  "kind": "param",
+  "ptype": "Double",
+  "file": "actions-output.cpp",
+  "section": "Export",
+  "desc": "Set export DPI"
+ },
+ {
+  "name": "export-filename",
+  "scope": "app",
+  "kind": "param",
+  "ptype": "String",
+  "file": "actions-output.cpp",
+  "section": "Export",
+  "desc": "Set export file name"
+ },
+ {
+  "name": "export-height",
+  "scope": "app",
+  "kind": "param",
+  "ptype": "Int",
+  "file": "actions-output.cpp",
+  "section": "Export",
+  "desc": "Set export height"
+ },
+ {
+  "name": "export-id",
+  "scope": "app",
+  "kind": "param",
+  "ptype": "String",
+  "file": "actions-output.cpp",
+  "section": "Export",
+  "desc": "Export selected ID(s)"
+ },
+ {
+  "name": "export-id-only",
+  "scope": "app",
+  "kind": "param",
+  "ptype": "Bool",
+  "file": "actions-output.cpp",
+  "section": "Export",
+  "desc": "Hide any objects not given in export-id option"
+ },
+ {
+  "name": "export-ignore-filters",
+  "scope": "app",
+  "kind": "param",
+  "ptype": "Bool",
+  "file": "actions-output.cpp",
+  "section": "Export",
+  "desc": "Export without filters to avoid rasterization for PDF, PS, EPS"
+ },
+ {
+  "name": "export-latex",
+  "scope": "app",
+  "kind": "param",
+  "ptype": "Bool",
+  "file": "actions-output.cpp",
+  "section": "Export",
+  "desc": "Export LaTeX"
+ },
+ {
+  "name": "export-margin",
+  "scope": "app",
+  "kind": "param",
+  "ptype": "Int",
+  "file": "actions-output.cpp",
+  "section": "Export",
+  "desc": "Set additional export margin"
+ },
+ {
+  "name": "export-overwrite",
+  "scope": "app",
+  "kind": "param",
+  "ptype": "Bool",
+  "file": "actions-output.cpp",
+  "section": "Export",
+  "desc": "Allow to overwrite existing files during export"
+ },
+ {
+  "name": "export-pdf-version",
+  "scope": "app",
+  "kind": "param",
+  "ptype": "String",
+  "file": "actions-output.cpp",
+  "section": "Export",
+  "desc": "Set PDF version"
+ },
+ {
+  "name": "export-plain-svg",
+  "scope": "app",
+  "kind": "param",
+  "ptype": "Bool",
+  "file": "actions-output.cpp",
+  "section": "Export",
+  "desc": "Export as plain SVG"
+ },
+ {
+  "name": "export-png-antialias",
+  "scope": "app",
+  "kind": "param",
+  "ptype": "Int",
+  "file": "actions-output.cpp",
+  "section": "Export",
+  "desc": "Set antialiasing level for PNG export"
+ },
+ {
+  "name": "export-png-color-mode",
+  "scope": "app",
+  "kind": "param",
+  "ptype": "String",
+  "file": "actions-output.cpp",
+  "section": "Export",
+  "desc": "Set color mode for PNG export"
+ },
+ {
+  "name": "export-png-compression",
+  "scope": "app",
+  "kind": "param",
+  "ptype": "Int",
+  "file": "actions-output.cpp",
+  "section": "Export",
+  "desc": "Set compression level for PNG export"
+ },
+ {
+  "name": "export-png-use-dithering",
+  "scope": "app",
+  "kind": "param",
+  "ptype": "Bool",
+  "file": "actions-output.cpp",
+  "section": "Export",
+  "desc": "Set dithering for PNG export"
+ },
+ {
+  "name": "export-ps-level",
+  "scope": "app",
+  "kind": "param",
+  "ptype": "Int",
+  "file": "actions-output.cpp",
+  "section": "Export",
+  "desc": "Set PostScript level"
+ },
+ {
+  "name": "export-text-to-path",
+  "scope": "app",
+  "kind": "param",
+  "ptype": "Bool",
+  "file": "actions-output.cpp",
+  "section": "Export",
+  "desc": "Convert texts to paths in the exported file"
+ },
+ {
+  "name": "export-type",
+  "scope": "app",
+  "kind": "param",
+  "ptype": "String",
+  "file": "actions-output.cpp",
+  "section": "Export",
+  "desc": "Set export file type"
+ },
+ {
+  "name": "export-use-hints",
+  "scope": "app",
+  "kind": "param",
+  "ptype": "Bool",
+  "file": "actions-output.cpp",
+  "section": "Export",
+  "desc": "Export using saved hints"
+ },
+ {
+  "name": "export-width",
+  "scope": "app",
+  "kind": "param",
+  "ptype": "Int",
+  "file": "actions-output.cpp",
+  "section": "Export",
+  "desc": "Set export width"
+ },
+ {
+  "name": "file-close",
+  "scope": "app",
+  "kind": "none",
+  "ptype": "",
+  "file": "actions-file.cpp",
+  "section": "File",
+  "desc": "Close active document"
+ },
+ {
+  "name": "file-new",
+  "scope": "app",
+  "kind": "param",
+  "ptype": "String",
+  "file": "actions-file.cpp",
+  "section": "File",
+  "desc": "Open new document using template"
+ },
+ {
+  "name": "file-open",
+  "scope": "app",
+  "kind": "param",
+  "ptype": "String",
+  "file": "actions-file.cpp",
+  "section": "File",
+  "desc": "Open file"
+ },
+ {
+  "name": "file-open-window",
+  "scope": "app",
+  "kind": "param",
+  "ptype": "String",
+  "file": "actions-file.cpp",
+  "section": "File",
+  "desc": "Open file window"
+ },
+ {
+  "name": "file-rebase",
+  "scope": "app",
+  "kind": "param",
+  "ptype": "Bool",
+  "file": "actions-file.cpp",
+  "section": "File",
+  "desc": "Replace current document's contents by contents of another file"
+ },
+ {
+  "name": "fit-canvas-to-drawing",
+  "scope": "app",
+  "kind": "none",
+  "ptype": "",
+  "file": "actions-edit-document.cpp"
+ },
+ {
+  "name": "fit-canvas-to-selection",
+  "scope": "app",
+  "kind": "none",
+  "ptype": "",
+  "file": "actions-edit.cpp",
+  "section": "Edit",
+  "desc": "Fit the page to the current selection"
+ },
+ {
+  "name": "inkscape-version",
+  "scope": "app",
+  "kind": "none",
+  "ptype": "",
+  "file": "actions-base.cpp",
+  "section": "Base",
+  "desc": "Print Inkscape version and exit"
+ },
+ {
+  "name": "last-effect",
+  "scope": "app",
+  "kind": "none",
+  "ptype": "",
+  "file": "actions-effect.cpp",
+  "section": "Extensions",
+  "desc": "Repeat the last extension with the same settings"
+ },
+ {
+  "name": "last-effect-pref",
+  "scope": "app",
+  "kind": "none",
+  "ptype": "",
+  "file": "actions-effect.cpp",
+  "section": "Extensions",
+  "desc": "Repeat the last extension with new settings"
+ },
+ {
+  "name": "list-input-types",
+  "scope": "app",
+  "kind": "none",
+  "ptype": "",
+  "file": "actions-base.cpp",
+  "section": "Base",
+  "desc": "Print a list of input file extensions and exit"
+ },
+ {
+  "name": "lock-all-guides",
+  "scope": "app",
+  "kind": "bool",
+  "ptype": "",
+  "file": "actions-edit-document.cpp"
+ },
+ {
+  "name": "no-convert-baseline",
+  "scope": "app",
+  "kind": "none",
+  "ptype": "",
+  "file": "actions-base.cpp",
+  "section": "Import",
+  "desc": "Do not convert text baselines in legacy Inkscape files"
+ },
+ {
+  "name": "object-add-corners-lpe",
+  "scope": "app",
+  "kind": "none",
+  "ptype": "",
+  "file": "actions-object.cpp",
+  "section": "Object",
+  "desc": "Add Corners Live Path Effect to path"
+ },
+ {
+  "name": "object-align",
+  "scope": "app",
+  "kind": "param",
+  "ptype": "String",
+  "file": "actions-object-align.cpp",
+  "section": "Object",
+  "desc": "Align selected objects; usage: [[left|hcenter|right] || [top|vcenter|bottom]] [last|first|biggest|smallest|page|drawing|selection|pref]? group? anchor?"
+ },
+ {
+  "name": "object-align-on-canvas",
+  "scope": "app",
+  "kind": "bool",
+  "ptype": "",
+  "file": "actions-object-align.cpp",
+  "section": "Object",
+  "desc": "Enable on-canvas alignment handles"
+ },
+ {
+  "name": "object-align-text",
+  "scope": "app",
+  "kind": "param",
+  "ptype": "String",
+  "file": "actions-object-align.cpp",
+  "section": "Object",
+  "desc": "Align selected text anchors; usage: [[vertical | horizontal] [last|first|biggest|smallest|page|drawing|selection]?"
+ },
+ {
+  "name": "object-distribute",
+  "scope": "app",
+  "kind": "param",
+  "ptype": "String",
+  "file": "actions-object-align.cpp",
+  "section": "Object",
+  "desc": "Distribute selected objects; usage: [hgap | left | hcenter | right | vgap | top | vcenter | bottom]"
+ },
+ {
+  "name": "object-distribute-text",
+  "scope": "app",
+  "kind": "param",
+  "ptype": "String",
+  "file": "actions-object-align.cpp",
+  "section": "Object",
+  "desc": "Distribute text anchors; usage [vertical | horizontal]"
+ },
+ {
+  "name": "object-flip-horizontal",
+  "scope": "app",
+  "kind": "none",
+  "ptype": "",
+  "file": "actions-object.cpp",
+  "section": "Object",
+  "desc": "Flip selected objects horizontally"
+ },
+ {
+  "name": "object-flip-vertical",
+  "scope": "app",
+  "kind": "none",
+  "ptype": "",
+  "file": "actions-object.cpp",
+  "section": "Object",
+  "desc": "Flip selected objects vertically"
+ },
+ {
+  "name": "object-rearrange",
+  "scope": "app",
+  "kind": "param",
+  "ptype": "String",
+  "file": "actions-object-align.cpp",
+  "section": "Object",
+  "desc": "Rearrange selected objects; usage: [graph | exchange | exchangez | rotate | randomize | unclump]"
+ },
+ {
+  "name": "object-release-clip",
+  "scope": "app",
+  "kind": "none",
+  "ptype": "",
+  "file": "actions-object.cpp",
+  "section": "Object",
+  "desc": "Remove clipping path from selection"
+ },
+ {
+  "name": "object-release-mask",
+  "scope": "app",
+  "kind": "none",
+  "ptype": "",
+  "file": "actions-object.cpp",
+  "section": "Object",
+  "desc": "Remove mask from selection"
+ },
+ {
+  "name": "object-remove-overlaps",
+  "scope": "app",
+  "kind": "param",
+  "ptype": "Tuple_DD",
+  "file": "actions-object-align.cpp",
+  "section": "Object",
+  "desc": "Remove overlaps between objects: requires two comma separated numbers (horizontal and vertical gaps)"
+ },
+ {
+  "name": "object-rotate-90-ccw",
+  "scope": "app",
+  "kind": "none",
+  "ptype": "",
+  "file": "actions-object.cpp",
+  "section": "Object",
+  "desc": "Rotate selection 90\u00b0 counter-clockwise"
+ },
+ {
+  "name": "object-rotate-90-cw",
+  "scope": "app",
+  "kind": "none",
+  "ptype": "",
+  "file": "actions-object.cpp",
+  "section": "Object",
+  "desc": "Rotate selection 90\u00b0 clockwise"
+ },
+ {
+  "name": "object-set-attribute",
+  "scope": "app",
+  "kind": "param",
+  "ptype": "String",
+  "file": "actions-object.cpp",
+  "section": "Object",
+  "desc": "Set or update an attribute of selected objects; usage: object-set-attribute:attribute name, attribute value;"
+ },
+ {
+  "name": "object-set-clip",
+  "scope": "app",
+  "kind": "none",
+  "ptype": "",
+  "file": "actions-object.cpp",
+  "section": "Object",
+  "desc": "Apply clipping path to selection (using the topmost object as clipping path)"
+ },
+ {
+  "name": "object-set-clip-group",
+  "scope": "app",
+  "kind": "none",
+  "ptype": "",
+  "file": "actions-object.cpp",
+  "section": "Object",
+  "desc": "Create a self-clipping group to which objects (not contributing to the clip-path) can be added"
+ },
+ {
+  "name": "object-set-inverse-clip",
+  "scope": "app",
+  "kind": "none",
+  "ptype": "",
+  "file": "actions-object.cpp",
+  "section": "Object",
+  "desc": "Apply inverse clipping path to selection (Power Clip LPE)"
+ },
+ {
+  "name": "object-set-inverse-mask",
+  "scope": "app",
+  "kind": "none",
+  "ptype": "",
+  "file": "actions-object.cpp",
+  "section": "Object",
+  "desc": "Apply inverse mask to selection (Power Mask LPE)"
+ },
+ {
+  "name": "object-set-mask",
+  "scope": "app",
+  "kind": "none",
+  "ptype": "",
+  "file": "actions-object.cpp",
+  "section": "Object",
+  "desc": "Apply mask to selection (using the topmost object as mask)"
+ },
+ {
+  "name": "object-set-property",
+  "scope": "app",
+  "kind": "param",
+  "ptype": "String",
+  "file": "actions-object.cpp",
+  "section": "Object",
+  "desc": "Set or update a property on selected objects; usage: object-set-property:property name, property value;"
+ },
+ {
+  "name": "object-stroke-to-path",
+  "scope": "app",
+  "kind": "none",
+  "ptype": "",
+  "file": "actions-object.cpp",
+  "section": "Object",
+  "desc": "Convert strokes to paths"
+ },
+ {
+  "name": "object-to-guides",
+  "scope": "app",
+  "kind": "none",
+  "ptype": "",
+  "file": "actions-edit.cpp",
+  "section": "Edit",
+  "desc": "Convert selected objects to a collection of guidelines aligned with their edges"
+ },
+ {
+  "name": "object-to-marker",
+  "scope": "app",
+  "kind": "none",
+  "ptype": "",
+  "file": "actions-edit.cpp",
+  "section": "Edit",
+  "desc": "Convert selection to a line marker"
+ },
+ {
+  "name": "object-to-path",
+  "scope": "app",
+  "kind": "none",
+  "ptype": "",
+  "file": "actions-object.cpp",
+  "section": "Object",
+  "desc": "Convert shapes to paths"
+ },
+ {
+  "name": "object-to-pattern",
+  "scope": "app",
+  "kind": "none",
+  "ptype": "",
+  "file": "actions-edit.cpp",
+  "section": "Edit",
+  "desc": "Convert selection to a rectangle with tiled pattern fill"
+ },
+ {
+  "name": "object-trace",
+  "scope": "app",
+  "kind": "param",
+  "ptype": "String",
+  "file": "actions-object.cpp"
+ },
+ {
+  "name": "object-unlink-clones",
+  "scope": "app",
+  "kind": "none",
+  "ptype": "",
+  "file": "actions-object.cpp",
+  "section": "Object",
+  "desc": "Unlink clones and symbols"
+ },
+ {
+  "name": "open-page",
+  "scope": "app",
+  "kind": "radio-i",
+  "ptype": "",
+  "file": "actions-base.cpp",
+  "section": "Import",
+  "desc": "Select PDF page number to import"
+ },
+ {
+  "name": "page-fit-to-selection",
+  "scope": "app",
+  "kind": "none",
+  "ptype": "",
+  "file": "actions-selection-object.cpp",
+  "section": "Page",
+  "desc": "Fit the page to the current selection or the drawing if there is no selection"
+ },
+ {
+  "name": "page-rotate",
+  "scope": "app",
+  "kind": "param",
+  "ptype": "Int",
+  "file": "actions-transform.cpp",
+  "section": "Transform",
+  "desc": "Rotate page by 90-degree rotation steps"
+ },
+ {
+  "name": "paste-height",
+  "scope": "app",
+  "kind": "none",
+  "ptype": "",
+  "file": "actions-edit.cpp",
+  "section": "Edit",
+  "desc": "Scale selection vertically to match the height of the copied object"
+ },
+ {
+  "name": "paste-height-separately",
+  "scope": "app",
+  "kind": "none",
+  "ptype": "",
+  "file": "actions-edit.cpp",
+  "section": "Edit",
+  "desc": "Scale each selected object vertically to match the height of the copied object"
+ },
+ {
+  "name": "paste-path-effect",
+  "scope": "app",
+  "kind": "none",
+  "ptype": "",
+  "file": "actions-edit.cpp",
+  "section": "Edit",
+  "desc": "Apply the path effect of the copied object to selection"
+ },
+ {
+  "name": "paste-size",
+  "scope": "app",
+  "kind": "none",
+  "ptype": "",
+  "file": "actions-edit.cpp",
+  "section": "Edit",
+  "desc": "Scale selection to match the size of the copied object"
+ },
+ {
+  "name": "paste-size-separately",
+  "scope": "app",
+  "kind": "none",
+  "ptype": "",
+  "file": "actions-edit.cpp",
+  "section": "Edit",
+  "desc": "Scale each selected object to match the size of the copied object"
+ },
+ {
+  "name": "paste-style",
+  "scope": "app",
+  "kind": "none",
+  "ptype": "",
+  "file": "actions-edit.cpp",
+  "section": "Edit",
+  "desc": "Apply the style of the copied object to selection"
+ },
+ {
+  "name": "paste-width",
+  "scope": "app",
+  "kind": "none",
+  "ptype": "",
+  "file": "actions-edit.cpp",
+  "section": "Edit",
+  "desc": "Scale selection horizontally to match the width of the copied object"
+ },
+ {
+  "name": "paste-width-separately",
+  "scope": "app",
+  "kind": "none",
+  "ptype": "",
+  "file": "actions-edit.cpp",
+  "section": "Edit",
+  "desc": "Scale each selected object horizontally to match the width of the copied object"
+ },
+ {
+  "name": "path-break-apart",
+  "scope": "app",
+  "kind": "none",
+  "ptype": "",
+  "file": "actions-paths.cpp",
+  "section": "Path",
+  "desc": "Break selected paths into subpaths"
+ },
+ {
+  "name": "path-combine",
+  "scope": "app",
+  "kind": "none",
+  "ptype": "",
+  "file": "actions-paths.cpp",
+  "section": "Path",
+  "desc": "Combine several paths into one"
+ },
+ {
+  "name": "path-cut",
+  "scope": "app",
+  "kind": "none",
+  "ptype": "",
+  "file": "actions-paths.cpp",
+  "section": "Path",
+  "desc": "Cut the bottom path's stroke into pieces, removing fill"
+ },
+ {
+  "name": "path-difference",
+  "scope": "app",
+  "kind": "none",
+  "ptype": "",
+  "file": "actions-paths.cpp",
+  "section": "Path",
+  "desc": "Create difference of selected paths (bottom minus top)"
+ },
+ {
+  "name": "path-division",
+  "scope": "app",
+  "kind": "none",
+  "ptype": "",
+  "file": "actions-paths.cpp",
+  "section": "Path",
+  "desc": "Cut the bottom path into pieces"
+ },
+ {
+  "name": "path-exclusion",
+  "scope": "app",
+  "kind": "none",
+  "ptype": "",
+  "file": "actions-paths.cpp",
+  "section": "Path",
+  "desc": "Create exclusive OR of selected paths (those parts that belong to only one path)"
+ },
+ {
+  "name": "path-fill-between-paths",
+  "scope": "app",
+  "kind": "none",
+  "ptype": "",
+  "file": "actions-paths.cpp",
+  "section": "Path",
+  "desc": "Create a fill object using the selected paths"
+ },
+ {
+  "name": "path-flatten",
+  "scope": "app",
+  "kind": "none",
+  "ptype": "",
+  "file": "actions-paths.cpp"
+ },
+ {
+  "name": "path-fracture",
+  "scope": "app",
+  "kind": "none",
+  "ptype": "",
+  "file": "actions-paths.cpp",
+  "section": "Path",
+  "desc": "Fracture one or more overlapping objects into all possible segments"
+ },
+ {
+  "name": "path-intersection",
+  "scope": "app",
+  "kind": "none",
+  "ptype": "",
+  "file": "actions-paths.cpp",
+  "section": "Path",
+  "desc": "Create intersection of selected paths"
+ },
+ {
+  "name": "path-simplify",
+  "scope": "app",
+  "kind": "none",
+  "ptype": "",
+  "file": "actions-paths.cpp",
+  "section": "Path",
+  "desc": "Simplify selected paths (remove extra nodes)"
+ },
+ {
+  "name": "path-split",
+  "scope": "app",
+  "kind": "none",
+  "ptype": "",
+  "file": "actions-paths.cpp",
+  "section": "Path",
+  "desc": "Split selected paths into non-overlapping sections"
+ },
+ {
+  "name": "path-union",
+  "scope": "app",
+  "kind": "none",
+  "ptype": "",
+  "file": "actions-paths.cpp",
+  "section": "Path",
+  "desc": "Create union of selected paths"
+ },
+ {
+  "name": "pattern-to-object",
+  "scope": "app",
+  "kind": "none",
+  "ptype": "",
+  "file": "actions-edit.cpp",
+  "section": "Edit",
+  "desc": "Extract objects from a tiled pattern fill"
+ },
+ {
+  "name": "preferences",
+  "scope": "app",
+  "kind": "none",
+  "ptype": "",
+  "file": "actions-dialogs.cpp",
+  "section": "Dialog",
+  "desc": "Edit global Inkscape preferences"
+ },
+ {
+  "name": "query-all",
+  "scope": "app",
+  "kind": "none",
+  "ptype": "",
+  "file": "actions-base.cpp",
+  "section": "Query",
+  "desc": "Query 'x', 'y', 'width', and 'height'"
+ },
+ {
+  "name": "query-height",
+  "scope": "app",
+  "kind": "none",
+  "ptype": "",
+  "file": "actions-base.cpp",
+  "section": "Query",
+  "desc": "Query 'height' value(s) of object(s)"
+ },
+ {
+  "name": "query-width",
+  "scope": "app",
+  "kind": "none",
+  "ptype": "",
+  "file": "actions-base.cpp",
+  "section": "Query",
+  "desc": "Query 'width' value(s) of object(s)"
+ },
+ {
+  "name": "query-x",
+  "scope": "app",
+  "kind": "none",
+  "ptype": "",
+  "file": "actions-base.cpp",
+  "section": "Query",
+  "desc": "Query 'x' value(s) of selected objects"
+ },
+ {
+  "name": "query-y",
+  "scope": "app",
+  "kind": "none",
+  "ptype": "",
+  "file": "actions-base.cpp",
+  "section": "Query",
+  "desc": "Query 'y' value(s) of selected objects"
+ },
+ {
+  "name": "quit",
+  "scope": "app",
+  "kind": "none",
+  "ptype": "",
+  "file": "actions-base.cpp",
+  "section": "Base",
+  "desc": "Quit Inkscape, check for data loss"
+ },
+ {
+  "name": "quit-immediate",
+  "scope": "app",
+  "kind": "none",
+  "ptype": "",
+  "file": "actions-base.cpp",
+  "section": "Base",
+  "desc": "Immediately quit Inkscape, no check for data loss"
+ },
+ {
+  "name": "remove-path-effect",
+  "scope": "app",
+  "kind": "none",
+  "ptype": "",
+  "file": "actions-edit.cpp",
+  "section": "Edit",
+  "desc": "Remove any path effects from selected objects"
+ },
+ {
+  "name": "select",
+  "scope": "app",
+  "kind": "radio-s",
+  "ptype": "",
+  "file": "actions-selection.cpp",
+  "section": "Select",
+  "desc": "Select by ID (deprecated)"
+ },
+ {
+  "name": "select-all",
+  "scope": "app",
+  "kind": "radio-s",
+  "ptype": "",
+  "file": "actions-selection.cpp",
+  "section": "Select",
+  "desc": "Select all; options: 'all' (every object including groups), 'layers', 'no-layers' (top level objects in layers), 'groups' (all groups including layers), 'no-groups' (all objects other than groups and layers, default)"
+ },
+ {
+  "name": "select-by-class",
+  "scope": "app",
+  "kind": "radio-s",
+  "ptype": "",
+  "file": "actions-selection.cpp",
+  "section": "Select",
+  "desc": "Select by class"
+ },
+ {
+  "name": "select-by-element",
+  "scope": "app",
+  "kind": "radio-s",
+  "ptype": "",
+  "file": "actions-selection.cpp",
+  "section": "Select",
+  "desc": "Select by SVG element (e.g. 'rect')"
+ },
+ {
+  "name": "select-by-id",
+  "scope": "app",
+  "kind": "radio-s",
+  "ptype": "",
+  "file": "actions-selection.cpp",
+  "section": "Select",
+  "desc": "Select by ID"
+ },
+ {
+  "name": "select-by-selector",
+  "scope": "app",
+  "kind": "radio-s",
+  "ptype": "",
+  "file": "actions-selection.cpp",
+  "section": "Select",
+  "desc": "Select by CSS selector"
+ },
+ {
+  "name": "select-clear",
+  "scope": "app",
+  "kind": "none",
+  "ptype": "",
+  "file": "actions-selection.cpp",
+  "section": "Select",
+  "desc": "Clear selection"
+ },
+ {
+  "name": "select-invert",
+  "scope": "app",
+  "kind": "radio-s",
+  "ptype": "",
+  "file": "actions-selection.cpp",
+  "section": "Select",
+  "desc": "Invert selection (unselect what is selected and select everything else)"
+ },
+ {
+  "name": "select-list",
+  "scope": "app",
+  "kind": "none",
+  "ptype": "",
+  "file": "actions-selection.cpp",
+  "section": "Select",
+  "desc": "Print a list of objects in current selection"
+ },
+ {
+  "name": "select-original",
+  "scope": "app",
+  "kind": "none",
+  "ptype": "",
+  "file": "actions-edit.cpp",
+  "section": "Edit",
+  "desc": "Select the object to which the selected clone is linked"
+ },
+ {
+  "name": "selection-bottom",
+  "scope": "app",
+  "kind": "none",
+  "ptype": "",
+  "file": "actions-selection-object.cpp",
+  "section": "Select",
+  "desc": "Lower selection to bottom"
+ },
+ {
+  "name": "selection-empty-backup",
+  "scope": "app",
+  "kind": "none",
+  "ptype": "",
+  "file": "actions-selection.cpp",
+  "section": "Select",
+  "desc": "Empty stored backup of selection of objects or nodes"
+ },
+ {
+  "name": "selection-group",
+  "scope": "app",
+  "kind": "none",
+  "ptype": "",
+  "file": "actions-selection-object.cpp"
+ },
+ {
+  "name": "selection-hide",
+  "scope": "app",
+  "kind": "none",
+  "ptype": "",
+  "file": "actions-hide-lock.cpp",
+  "section": "Hide and Lock",
+  "desc": "Hide all selected objects"
+ },
+ {
+  "name": "selection-link",
+  "scope": "app",
+  "kind": "none",
+  "ptype": "",
+  "file": "actions-selection-object.cpp"
+ },
+ {
+  "name": "selection-lock",
+  "scope": "app",
+  "kind": "none",
+  "ptype": "",
+  "file": "actions-hide-lock.cpp",
+  "section": "Hide and Lock",
+  "desc": "Lock all selected objects"
+ },
+ {
+  "name": "selection-lower",
+  "scope": "app",
+  "kind": "none",
+  "ptype": "",
+  "file": "actions-selection-object.cpp",
+  "section": "Select",
+  "desc": "Lower selection one step"
+ },
+ {
+  "name": "selection-make-bitmap-copy",
+  "scope": "app",
+  "kind": "none",
+  "ptype": "",
+  "file": "actions-selection-object.cpp",
+  "section": "Select",
+  "desc": "Export selection to a bitmap and insert it into document"
+ },
+ {
+  "name": "selection-raise",
+  "scope": "app",
+  "kind": "none",
+  "ptype": "",
+  "file": "actions-selection-object.cpp",
+  "section": "Select",
+  "desc": "Raise selection one step"
+ },
+ {
+  "name": "selection-restore-backup",
+  "scope": "app",
+  "kind": "none",
+  "ptype": "",
+  "file": "actions-selection.cpp",
+  "section": "Select",
+  "desc": "Restore backup of stored selection of objects or nodes"
+ },
+ {
+  "name": "selection-set-backup",
+  "scope": "app",
+  "kind": "none",
+  "ptype": "",
+  "file": "actions-selection.cpp",
+  "section": "Select",
+  "desc": "Set backup of current selection of objects or nodes"
+ },
+ {
+  "name": "selection-stack-down",
+  "scope": "app",
+  "kind": "none",
+  "ptype": "",
+  "file": "actions-selection-object.cpp",
+  "section": "Select",
+  "desc": "Move the selection down in the stack order"
+ },
+ {
+  "name": "selection-stack-up",
+  "scope": "app",
+  "kind": "none",
+  "ptype": "",
+  "file": "actions-selection-object.cpp",
+  "section": "Select",
+  "desc": "Move the selection up in the stack order"
+ },
+ {
+  "name": "selection-top",
+  "scope": "app",
+  "kind": "none",
+  "ptype": "",
+  "file": "actions-selection-object.cpp",
+  "section": "Select",
+  "desc": "Raise selection to top"
+ },
+ {
+  "name": "selection-ungroup",
+  "scope": "app",
+  "kind": "none",
+  "ptype": "",
+  "file": "actions-selection-object.cpp",
+  "section": "Select",
+  "desc": "Ungroup selected objects"
+ },
+ {
+  "name": "selection-ungroup-pop",
+  "scope": "app",
+  "kind": "none",
+  "ptype": "",
+  "file": "actions-selection-object.cpp",
+  "section": "Select",
+  "desc": "Pop selected objects out of group"
+ },
+ {
+  "name": "selection-unhide",
+  "scope": "app",
+  "kind": "none",
+  "ptype": "",
+  "file": "actions-hide-lock.cpp",
+  "section": "Hide and Lock",
+  "desc": "Unhide all selected objects"
+ },
+ {
+  "name": "selection-unhide-below",
+  "scope": "app",
+  "kind": "none",
+  "ptype": "",
+  "file": "actions-hide-lock.cpp",
+  "section": "Hide and Lock",
+  "desc": "Unhide all items inside selected objects"
+ },
+ {
+  "name": "selection-unlock",
+  "scope": "app",
+  "kind": "none",
+  "ptype": "",
+  "file": "actions-hide-lock.cpp",
+  "section": "Hide and Lock",
+  "desc": "Unlock all selected objects"
+ },
+ {
+  "name": "selection-unlock-below",
+  "scope": "app",
+  "kind": "none",
+  "ptype": "",
+  "file": "actions-hide-lock.cpp",
+  "section": "Hide and Lock",
+  "desc": "Unlock all items inside selected objects"
+ },
+ {
+  "name": "set-display-unit",
+  "scope": "app",
+  "kind": "radio-s",
+  "ptype": "",
+  "file": "actions-edit-document.cpp"
+ },
+ {
+  "name": "show-all-guides",
+  "scope": "app",
+  "kind": "bool",
+  "ptype": "",
+  "file": "actions-edit-document.cpp"
+ },
+ {
+  "name": "show-grids",
+  "scope": "app",
+  "kind": "bool",
+  "ptype": "",
+  "file": "actions-edit-document.cpp"
+ },
+ {
+  "name": "swap-fill-and-stroke",
+  "scope": "app",
+  "kind": "none",
+  "ptype": "",
+  "file": "actions-edit.cpp",
+  "section": "Edit",
+  "desc": "Swap fill and stroke of an object"
+ },
+ {
+  "name": "system-data-directory",
+  "scope": "app",
+  "kind": "none",
+  "ptype": "",
+  "file": "actions-base.cpp",
+  "section": "Base",
+  "desc": "Print system data directory and exit"
+ },
+ {
+  "name": "text-convert-to-glyphs",
+  "scope": "app",
+  "kind": "none",
+  "ptype": "",
+  "file": "actions-text.cpp",
+  "section": "Text",
+  "desc": "Convert text into individual glyphs"
+ },
+ {
+  "name": "text-convert-to-regular",
+  "scope": "app",
+  "kind": "none",
+  "ptype": "",
+  "file": "actions-text.cpp",
+  "section": "Text",
+  "desc": "Convert flowed text to regular text object (preserves appearance)"
+ },
+ {
+  "name": "text-flow-into-frame",
+  "scope": "app",
+  "kind": "none",
+  "ptype": "",
+  "file": "actions-text.cpp",
+  "section": "Text",
+  "desc": "Put text into a frame (path or shape), creating a flowed text linked to the frame object"
+ },
+ {
+  "name": "text-flow-subtract-frame",
+  "scope": "app",
+  "kind": "none",
+  "ptype": "",
+  "file": "actions-text.cpp",
+  "section": "Text",
+  "desc": "Flow text around a frame (path or shape), only available for SVG 2.0 Flow text."
+ },
+ {
+  "name": "text-put-on-path",
+  "scope": "app",
+  "kind": "none",
+  "ptype": "",
+  "file": "actions-text.cpp",
+  "section": "Text",
+  "desc": "Put text on path"
+ },
+ {
+  "name": "text-remove-from-path",
+  "scope": "app",
+  "kind": "none",
+  "ptype": "",
+  "file": "actions-text.cpp",
+  "section": "Text",
+  "desc": "Remove text from path"
+ },
+ {
+  "name": "text-unflow",
+  "scope": "app",
+  "kind": "none",
+  "ptype": "",
+  "file": "actions-text.cpp",
+  "section": "Text",
+  "desc": "Remove text from frame (creates a single-line text object)"
+ },
+ {
+  "name": "text-unkern",
+  "scope": "app",
+  "kind": "none",
+  "ptype": "",
+  "file": "actions-text.cpp",
+  "section": "Text",
+  "desc": "Remove all manual kerns and glyph rotations from a text object"
+ },
+ {
+  "name": "transform-grow",
+  "scope": "app",
+  "kind": "param",
+  "ptype": "Double",
+  "file": "actions-transform.cpp",
+  "section": "Transform",
+  "desc": "Grow/shrink selected objects"
+ },
+ {
+  "name": "transform-grow-step",
+  "scope": "app",
+  "kind": "param",
+  "ptype": "Double",
+  "file": "actions-transform.cpp",
+  "section": "Transform",
+  "desc": "Grow/shrink selected objects by multiple of step value"
+ },
+ {
+  "name": "transform-reapply",
+  "scope": "app",
+  "kind": "none",
+  "ptype": "",
+  "file": "actions-transform.cpp",
+  "section": "Transform",
+  "desc": "Reapply the last transformation to the selection"
+ },
+ {
+  "name": "transform-remove",
+  "scope": "app",
+  "kind": "none",
+  "ptype": "",
+  "file": "actions-transform.cpp",
+  "section": "Transform",
+  "desc": "Remove any transforms from selected objects"
+ },
+ {
+  "name": "transform-rotate",
+  "scope": "app",
+  "kind": "param",
+  "ptype": "Double",
+  "file": "actions-transform.cpp",
+  "section": "Transform",
+  "desc": "Rotate selected objects"
+ },
+ {
+  "name": "transform-rotate-step",
+  "scope": "app",
+  "kind": "param",
+  "ptype": "Double",
+  "file": "actions-transform.cpp",
+  "section": "Transform",
+  "desc": "Rotate selected objects by multiple of step value"
+ },
+ {
+  "name": "transform-scale",
+  "scope": "app",
+  "kind": "param",
+  "ptype": "Double",
+  "file": "actions-transform.cpp",
+  "section": "Transform",
+  "desc": "Scale selected objects by scale factor"
+ },
+ {
+  "name": "transform-translate",
+  "scope": "app",
+  "kind": "param",
+  "ptype": "String",
+  "file": "actions-transform.cpp",
+  "section": "Transform",
+  "desc": "Translate selected objects (dx,dy)"
+ },
+ {
+  "name": "tutorial-advanced",
+  "scope": "app",
+  "kind": "none",
+  "ptype": "",
+  "file": "actions-tutorial.cpp",
+  "section": "Tutorial",
+  "desc": "Advanced Inkscape topics"
+ },
+ {
+  "name": "tutorial-basic",
+  "scope": "app",
+  "kind": "none",
+  "ptype": "",
+  "file": "actions-tutorial.cpp",
+  "section": "Tutorial",
+  "desc": "Getting started with Inkscape"
+ },
+ {
+  "name": "tutorial-calligraphy",
+  "scope": "app",
+  "kind": "none",
+  "ptype": "",
+  "file": "actions-tutorial.cpp",
+  "section": "Tutorial",
+  "desc": "Using the Calligraphy pen tool"
+ },
+ {
+  "name": "tutorial-design",
+  "scope": "app",
+  "kind": "none",
+  "ptype": "",
+  "file": "actions-tutorial.cpp",
+  "section": "Tutorial",
+  "desc": "Principles of design in the tutorial form"
+ },
+ {
+  "name": "tutorial-interpolate",
+  "scope": "app",
+  "kind": "none",
+  "ptype": "",
+  "file": "actions-tutorial.cpp",
+  "section": "Tutorial",
+  "desc": "Using the interpolate extension"
+ },
+ {
+  "name": "tutorial-shapes",
+  "scope": "app",
+  "kind": "none",
+  "ptype": "",
+  "file": "actions-tutorial.cpp",
+  "section": "Tutorial",
+  "desc": "Using shape tools to create and edit shapes"
+ },
+ {
+  "name": "tutorial-tips",
+  "scope": "app",
+  "kind": "none",
+  "ptype": "",
+  "file": "actions-tutorial.cpp",
+  "section": "Tutorial",
+  "desc": "Miscellaneous tips and tricks"
+ },
+ {
+  "name": "tutorial-tracing",
+  "scope": "app",
+  "kind": "none",
+  "ptype": "",
+  "file": "actions-tutorial.cpp",
+  "section": "Tutorial",
+  "desc": "Using bitmap tracing"
+ },
+ {
+  "name": "tutorial-tracing-pixelart",
+  "scope": "app",
+  "kind": "none",
+  "ptype": "",
+  "file": "actions-tutorial.cpp",
+  "section": "Tutorial",
+  "desc": "Using Trace Pixel Art dialog"
+ },
+ {
+  "name": "unhide-all",
+  "scope": "app",
+  "kind": "none",
+  "ptype": "",
+  "file": "actions-hide-lock.cpp",
+  "section": "Hide and Lock",
+  "desc": "Unhide all objects"
+ },
+ {
+  "name": "unlock-all",
+  "scope": "app",
+  "kind": "none",
+  "ptype": "",
+  "file": "actions-hide-lock.cpp",
+  "section": "Hide and Lock",
+  "desc": "Unlock all objects"
+ },
+ {
+  "name": "unselect",
+  "scope": "app",
+  "kind": "radio-s",
+  "ptype": "",
+  "file": "actions-selection.cpp",
+  "section": "Select",
+  "desc": "Deselect by ID (deprecated)"
+ },
+ {
+  "name": "unselect-by-id",
+  "scope": "app",
+  "kind": "radio-s",
+  "ptype": "",
+  "file": "actions-selection.cpp",
+  "section": "Select",
+  "desc": "Deselect by ID"
+ },
+ {
+  "name": "user-data-directory",
+  "scope": "app",
+  "kind": "none",
+  "ptype": "",
+  "file": "actions-base.cpp",
+  "section": "Base",
+  "desc": "Print user data directory and exit"
+ },
+ {
+  "name": "window-close",
+  "scope": "app",
+  "kind": "none",
+  "ptype": "",
+  "file": "actions-window.cpp",
+  "section": "Window",
+  "desc": "Close the active window, does not check for data loss"
+ },
+ {
+  "name": "window-crash",
+  "scope": "app",
+  "kind": "none",
+  "ptype": "",
+  "file": "actions-window.cpp",
+  "section": "Window",
+  "desc": "Force Inkscape to crash, useful for testing."
+ },
+ {
+  "name": "window-open",
+  "scope": "app",
+  "kind": "none",
+  "ptype": "",
+  "file": "actions-window.cpp",
+  "section": "Window",
+  "desc": "Open a window for the active document; GUI only"
+ },
+ {
+  "name": "window-query-geometry",
+  "scope": "app",
+  "kind": "none",
+  "ptype": "",
+  "file": "actions-window.cpp",
+  "section": "Window",
+  "desc": "Query the active window's location and size"
+ },
+ {
+  "name": "window-set-geometry",
+  "scope": "app",
+  "kind": "param",
+  "ptype": "String",
+  "file": "actions-window.cpp",
+  "section": "Window",
+  "desc": "Set the active window's location and size (x, y, width, height)"
+ },
+ {
+  "name": "add-strokes-to-paths",
+  "scope": "group",
+  "kind": "none",
+  "ptype": "",
+  "file": "actions-svg-processing.cpp"
+ },
+ {
+  "name": "all-clones-to-objects",
+  "scope": "group",
+  "kind": "none",
+  "ptype": "",
+  "file": "actions-svg-processing.cpp"
+ },
+ {
+  "name": "all-objects-to-paths",
+  "scope": "group",
+  "kind": "none",
+  "ptype": "",
+  "file": "actions-svg-processing.cpp"
+ },
+ {
+  "name": "canvas-color-manage",
+  "scope": "win",
+  "kind": "bool",
+  "ptype": "",
+  "file": "actions-canvas-mode.cpp",
+  "section": "Canvas Display",
+  "desc": "Toggle between normal and color managed modes"
+ },
+ {
+  "name": "canvas-color-mode",
+  "scope": "win",
+  "kind": "bool",
+  "ptype": "",
+  "file": "actions-canvas-mode.cpp",
+  "section": "Canvas Display",
+  "desc": "Toggle between normal and grayscale modes"
+ },
+ {
+  "name": "canvas-command-palette",
+  "scope": "win",
+  "kind": "none",
+  "ptype": "",
+  "file": "actions-view-mode.cpp",
+  "section": "Canvas Display",
+  "desc": "Show or hide the on-canvas command palette"
+ },
+ {
+  "name": "canvas-commands-bar",
+  "scope": "win",
+  "kind": "bool",
+  "ptype": "",
+  "file": "actions-view-mode.cpp",
+  "section": "Canvas Display",
+  "desc": "Show or hide the Commands bar (under the menu)"
+ },
+ {
+  "name": "canvas-display-mode",
+  "scope": "win",
+  "kind": "radio-i",
+  "ptype": "",
+  "file": "actions-canvas-mode.cpp"
+ },
+ {
+  "name": "canvas-display-mode-cycle",
+  "scope": "win",
+  "kind": "none",
+  "ptype": "",
+  "file": "actions-canvas-mode.cpp",
+  "section": "Canvas Display",
+  "desc": "Cycle through display modes"
+ },
+ {
+  "name": "canvas-display-mode-toggle",
+  "scope": "win",
+  "kind": "none",
+  "ptype": "",
+  "file": "actions-canvas-mode.cpp",
+  "section": "Canvas Display",
+  "desc": "Toggle between normal and last non-normal mode"
+ },
+ {
+  "name": "canvas-flip-horizontal",
+  "scope": "win",
+  "kind": "none",
+  "ptype": "",
+  "file": "actions-canvas-transform.cpp",
+  "section": "Canvas Geometry",
+  "desc": "Flip canvas horizontally"
+ },
+ {
+  "name": "canvas-flip-reset",
+  "scope": "win",
+  "kind": "none",
+  "ptype": "",
+  "file": "actions-canvas-transform.cpp",
+  "section": "Canvas Geometry",
+  "desc": "Reset canvas flipping"
+ },
+ {
+  "name": "canvas-flip-vertical",
+  "scope": "win",
+  "kind": "none",
+  "ptype": "",
+  "file": "actions-canvas-transform.cpp",
+  "section": "Canvas Geometry",
+  "desc": "Flip canvas vertically"
+ },
+ {
+  "name": "canvas-interface-mode",
+  "scope": "win",
+  "kind": "bool",
+  "ptype": "",
+  "file": "actions-view-mode.cpp",
+  "section": "Canvas Display",
+  "desc": "Toggle wide or narrow screen setup"
+ },
+ {
+  "name": "canvas-palette",
+  "scope": "win",
+  "kind": "bool",
+  "ptype": "",
+  "file": "actions-view-mode.cpp",
+  "section": "Canvas Display",
+  "desc": "Show or hide the color palette"
+ },
+ {
+  "name": "canvas-rotate-absolute-degrees",
+  "scope": "win",
+  "kind": "param",
+  "ptype": "Double",
+  "file": "actions-canvas-transform.cpp",
+  "section": "Canvas Geometry",
+  "desc": "Rotate to an absolute value (degrees)"
+ },
+ {
+  "name": "canvas-rotate-absolute-radians",
+  "scope": "win",
+  "kind": "param",
+  "ptype": "Double",
+  "file": "actions-canvas-transform.cpp",
+  "section": "Canvas Geometry",
+  "desc": "Rotate to an absolute value (radians)"
+ },
+ {
+  "name": "canvas-rotate-ccw",
+  "scope": "win",
+  "kind": "none",
+  "ptype": "",
+  "file": "actions-canvas-transform.cpp",
+  "section": "Canvas Geometry",
+  "desc": "Rotate canvas counter-clockwise"
+ },
+ {
+  "name": "canvas-rotate-cw",
+  "scope": "win",
+  "kind": "none",
+  "ptype": "",
+  "file": "actions-canvas-transform.cpp",
+  "section": "Canvas Geometry",
+  "desc": "Rotate canvas clockwise"
+ },
+ {
+  "name": "canvas-rotate-lock",
+  "scope": "win",
+  "kind": "bool",
+  "ptype": "",
+  "file": "actions-canvas-transform.cpp",
+  "section": "Canvas Geometry",
+  "desc": "Lock canvas rotation"
+ },
+ {
+  "name": "canvas-rotate-relative-degrees",
+  "scope": "win",
+  "kind": "param",
+  "ptype": "Double",
+  "file": "actions-canvas-transform.cpp",
+  "section": "Canvas Geometry",
+  "desc": "Rotate by a relative amount (degrees)"
+ },
+ {
+  "name": "canvas-rotate-relative-radians",
+  "scope": "win",
+  "kind": "param",
+  "ptype": "Double",
+  "file": "actions-canvas-transform.cpp",
+  "section": "Canvas Geometry",
+  "desc": "Rotate by a relative amount (radians)"
+ },
+ {
+  "name": "canvas-rotate-reset",
+  "scope": "win",
+  "kind": "none",
+  "ptype": "",
+  "file": "actions-canvas-transform.cpp",
+  "section": "Canvas Geometry",
+  "desc": "Reset canvas rotation"
+ },
+ {
+  "name": "canvas-rulers",
+  "scope": "win",
+  "kind": "bool",
+  "ptype": "",
+  "file": "actions-view-mode.cpp",
+  "section": "Canvas Display",
+  "desc": "Show or hide the canvas rulers"
+ },
+ {
+  "name": "canvas-scroll-bars",
+  "scope": "win",
+  "kind": "bool",
+  "ptype": "",
+  "file": "actions-view-mode.cpp",
+  "section": "Canvas Display",
+  "desc": "Show or hide the canvas scrollbars"
+ },
+ {
+  "name": "canvas-snap-controls-bar",
+  "scope": "win",
+  "kind": "bool",
+  "ptype": "",
+  "file": "actions-view-mode.cpp",
+  "section": "Canvas Display",
+  "desc": "Show or hide the snapping controls"
+ },
+ {
+  "name": "canvas-split-mode",
+  "scope": "win",
+  "kind": "radio-i",
+  "ptype": "",
+  "file": "actions-canvas-mode.cpp"
+ },
+ {
+  "name": "canvas-statusbar",
+  "scope": "win",
+  "kind": "bool",
+  "ptype": "",
+  "file": "actions-view-mode.cpp",
+  "section": "Canvas Display",
+  "desc": "Show or hide the statusbar (at the bottom of the window)"
+ },
+ {
+  "name": "canvas-tool-control-bar",
+  "scope": "win",
+  "kind": "bool",
+  "ptype": "",
+  "file": "actions-view-mode.cpp",
+  "section": "Canvas Display",
+  "desc": "Show or hide the Tool Controls bar"
+ },
+ {
+  "name": "canvas-toolbox",
+  "scope": "win",
+  "kind": "bool",
+  "ptype": "",
+  "file": "actions-view-mode.cpp",
+  "section": "Canvas Display",
+  "desc": "Show or hide the main toolbox (on the left)"
+ },
+ {
+  "name": "canvas-zoom-1-1",
+  "scope": "win",
+  "kind": "none",
+  "ptype": "",
+  "file": "actions-canvas-transform.cpp",
+  "section": "Canvas Geometry",
+  "desc": "Zoom to 1:1"
+ },
+ {
+  "name": "canvas-zoom-1-2",
+  "scope": "win",
+  "kind": "none",
+  "ptype": "",
+  "file": "actions-canvas-transform.cpp",
+  "section": "Canvas Geometry",
+  "desc": "Zoom to 1:2"
+ },
+ {
+  "name": "canvas-zoom-2-1",
+  "scope": "win",
+  "kind": "none",
+  "ptype": "",
+  "file": "actions-canvas-transform.cpp",
+  "section": "Canvas Geometry",
+  "desc": "Zoom to 2:1"
+ },
+ {
+  "name": "canvas-zoom-absolute",
+  "scope": "win",
+  "kind": "param",
+  "ptype": "Double",
+  "file": "actions-canvas-transform.cpp",
+  "section": "Canvas Geometry",
+  "desc": "Zoom to an absolute value"
+ },
+ {
+  "name": "canvas-zoom-center-page",
+  "scope": "win",
+  "kind": "none",
+  "ptype": "",
+  "file": "actions-canvas-transform.cpp",
+  "section": "Canvas Geometry",
+  "desc": "Center page in window"
+ },
+ {
+  "name": "canvas-zoom-drawing",
+  "scope": "win",
+  "kind": "none",
+  "ptype": "",
+  "file": "actions-canvas-transform.cpp",
+  "section": "Canvas Geometry",
+  "desc": "Zoom to fit drawing in window"
+ },
+ {
+  "name": "canvas-zoom-in",
+  "scope": "win",
+  "kind": "none",
+  "ptype": "",
+  "file": "actions-canvas-transform.cpp",
+  "section": "Canvas Geometry",
+  "desc": "Zoom in"
+ },
+ {
+  "name": "canvas-zoom-next",
+  "scope": "win",
+  "kind": "none",
+  "ptype": "",
+  "file": "actions-canvas-transform.cpp",
+  "section": "Canvas Geometry",
+  "desc": "Go to next zoom (from the history of zooms)"
+ },
+ {
+  "name": "canvas-zoom-out",
+  "scope": "win",
+  "kind": "none",
+  "ptype": "",
+  "file": "actions-canvas-transform.cpp",
+  "section": "Canvas Geometry",
+  "desc": "Zoom out"
+ },
+ {
+  "name": "canvas-zoom-page",
+  "scope": "win",
+  "kind": "none",
+  "ptype": "",
+  "file": "actions-canvas-transform.cpp",
+  "section": "Canvas Geometry",
+  "desc": "Zoom to fit page in window"
+ },
+ {
+  "name": "canvas-zoom-page-width",
+  "scope": "win",
+  "kind": "none",
+  "ptype": "",
+  "file": "actions-canvas-transform.cpp",
+  "section": "Canvas Geometry",
+  "desc": "Zoom to fit page width in window"
+ },
+ {
+  "name": "canvas-zoom-prev",
+  "scope": "win",
+  "kind": "none",
+  "ptype": "",
+  "file": "actions-canvas-transform.cpp",
+  "section": "Canvas Geometry",
+  "desc": "Go back to previous zoom (from the history of zooms)"
+ },
+ {
+  "name": "canvas-zoom-relative",
+  "scope": "win",
+  "kind": "param",
+  "ptype": "Double",
+  "file": "actions-canvas-transform.cpp",
+  "section": "Canvas Geometry",
+  "desc": "Zoom by a relative amount"
+ },
+ {
+  "name": "canvas-zoom-selection",
+  "scope": "win",
+  "kind": "none",
+  "ptype": "",
+  "file": "actions-canvas-transform.cpp",
+  "section": "Canvas Geometry",
+  "desc": "Zoom to fit selection in window"
+ },
+ {
+  "name": "dialog-open",
+  "scope": "win",
+  "kind": "param",
+  "ptype": "String",
+  "file": "actions-dialogs.cpp"
+ },
+ {
+  "name": "dialog-toggle",
+  "scope": "win",
+  "kind": "none",
+  "ptype": "",
+  "file": "actions-dialogs.cpp",
+  "section": "Dialog",
+  "desc": "Show or hide all dialogs"
+ },
+ {
+  "name": "document-cleanup",
+  "scope": "win",
+  "kind": "none",
+  "ptype": "",
+  "file": "actions-file-window.cpp",
+  "section": "Window-File",
+  "desc": "Remove unused definitions (such as gradients or clipping paths) from the document"
+ },
+ {
+  "name": "document-close",
+  "scope": "win",
+  "kind": "none",
+  "ptype": "",
+  "file": "actions-file-window.cpp",
+  "section": "Window-File",
+  "desc": "Close window (unless last window)"
+ },
+ {
+  "name": "document-dialog-templates",
+  "scope": "win",
+  "kind": "none",
+  "ptype": "",
+  "file": "actions-file-window.cpp",
+  "section": "Window-File",
+  "desc": "Create new project from template"
+ },
+ {
+  "name": "document-import",
+  "scope": "win",
+  "kind": "none",
+  "ptype": "",
+  "file": "actions-file-window.cpp",
+  "section": "Window-File",
+  "desc": "Import a bitmap or SVG image into this document"
+ },
+ {
+  "name": "document-new",
+  "scope": "win",
+  "kind": "none",
+  "ptype": "",
+  "file": "actions-file-window.cpp",
+  "section": "Window-File",
+  "desc": "Create new document from the default template"
+ },
+ {
+  "name": "document-open",
+  "scope": "win",
+  "kind": "none",
+  "ptype": "",
+  "file": "actions-file-window.cpp",
+  "section": "Window-File",
+  "desc": "Open an existing document"
+ },
+ {
+  "name": "document-print",
+  "scope": "win",
+  "kind": "none",
+  "ptype": "",
+  "file": "actions-file-window.cpp",
+  "section": "Window-File",
+  "desc": "Print document"
+ },
+ {
+  "name": "document-revert",
+  "scope": "win",
+  "kind": "none",
+  "ptype": "",
+  "file": "actions-file-window.cpp",
+  "section": "Window-File",
+  "desc": "Revert to the last saved version of document (changes will be lost)"
+ },
+ {
+  "name": "document-save",
+  "scope": "win",
+  "kind": "none",
+  "ptype": "",
+  "file": "actions-file-window.cpp",
+  "section": "Window-File",
+  "desc": "Save document"
+ },
+ {
+  "name": "document-save-as",
+  "scope": "win",
+  "kind": "none",
+  "ptype": "",
+  "file": "actions-file-window.cpp",
+  "section": "Window-File",
+  "desc": "Save document under a new name"
+ },
+ {
+  "name": "document-save-copy",
+  "scope": "win",
+  "kind": "none",
+  "ptype": "",
+  "file": "actions-file-window.cpp",
+  "section": "Window-File",
+  "desc": "Save a copy of the document under a new name"
+ },
+ {
+  "name": "document-save-template",
+  "scope": "win",
+  "kind": "none",
+  "ptype": "",
+  "file": "actions-file-window.cpp",
+  "section": "Window-File",
+  "desc": "Save a copy of the document as template"
+ },
+ {
+  "name": "help-url-ask-question",
+  "scope": "win",
+  "kind": "none",
+  "ptype": "",
+  "file": "actions-help-url.cpp",
+  "section": "Help Url",
+  "desc": "Ask Us a Question"
+ },
+ {
+  "name": "help-url-beginners-guide",
+  "scope": "win",
+  "kind": "none",
+  "ptype": "",
+  "file": "actions-help-url.cpp",
+  "section": "Help Url",
+  "desc": "Beginners' Guide"
+ },
+ {
+  "name": "help-url-donate",
+  "scope": "win",
+  "kind": "none",
+  "ptype": "",
+  "file": "actions-help-url.cpp",
+  "section": "Help Url",
+  "desc": "Donate to Inkscape"
+ },
+ {
+  "name": "help-url-faq",
+  "scope": "win",
+  "kind": "none",
+  "ptype": "",
+  "file": "actions-help-url.cpp",
+  "section": "Help Url",
+  "desc": "FAQ"
+ },
+ {
+  "name": "help-url-inkex",
+  "scope": "win",
+  "kind": "none",
+  "ptype": "",
+  "file": "actions-help-url.cpp",
+  "section": "Help Url",
+  "desc": "Extension Development Guide"
+ },
+ {
+  "name": "help-url-keys",
+  "scope": "win",
+  "kind": "none",
+  "ptype": "",
+  "file": "actions-help-url.cpp",
+  "section": "Help Url",
+  "desc": "Keys and Mouse Reference"
+ },
+ {
+  "name": "help-url-man",
+  "scope": "win",
+  "kind": "none",
+  "ptype": "",
+  "file": "actions-help-url.cpp",
+  "section": "Help Url",
+  "desc": "Command Line Options"
+ },
+ {
+  "name": "help-url-manual",
+  "scope": "win",
+  "kind": "none",
+  "ptype": "",
+  "file": "actions-help-url.cpp",
+  "section": "Help Url",
+  "desc": "Inkscape Manual"
+ },
+ {
+  "name": "help-url-release-notes",
+  "scope": "win",
+  "kind": "none",
+  "ptype": "",
+  "file": "actions-help-url.cpp",
+  "section": "Help Url",
+  "desc": "New in This Version"
+ },
+ {
+  "name": "help-url-report-bug",
+  "scope": "win",
+  "kind": "none",
+  "ptype": "",
+  "file": "actions-help-url.cpp",
+  "section": "Help Url",
+  "desc": "Report a Bug"
+ },
+ {
+  "name": "help-url-svg11-spec",
+  "scope": "win",
+  "kind": "none",
+  "ptype": "",
+  "file": "actions-help-url.cpp",
+  "section": "Help Url",
+  "desc": "SVG 1.1 Specification"
+ },
+ {
+  "name": "help-url-svg2-spec",
+  "scope": "win",
+  "kind": "none",
+  "ptype": "",
+  "file": "actions-help-url.cpp",
+  "section": "Help Url",
+  "desc": "SVG 2 Specification"
+ },
+ {
+  "name": "insert-bounding-boxes",
+  "scope": "group",
+  "kind": "none",
+  "ptype": "",
+  "file": "actions-svg-processing.cpp"
+ },
+ {
+  "name": "insert-hatch-polyfill",
+  "scope": "group",
+  "kind": "none",
+  "ptype": "",
+  "file": "actions-svg-processing.cpp"
+ },
+ {
+  "name": "insert-mesh-polyfill",
+  "scope": "group",
+  "kind": "none",
+  "ptype": "",
+  "file": "actions-svg-processing.cpp"
+ },
+ {
+  "name": "insert-path-data",
+  "scope": "group",
+  "kind": "none",
+  "ptype": "",
+  "file": "actions-svg-processing.cpp"
+ },
+ {
+  "name": "insert-text-fallback",
+  "scope": "group",
+  "kind": "none",
+  "ptype": "",
+  "file": "actions-svg-processing.cpp"
+ },
+ {
+  "name": "layer-bottom",
+  "scope": "win",
+  "kind": "none",
+  "ptype": "",
+  "file": "actions-layer.cpp",
+  "section": "Layer",
+  "desc": "Lower the current layer to the bottom"
+ },
+ {
+  "name": "layer-delete",
+  "scope": "win",
+  "kind": "none",
+  "ptype": "",
+  "file": "actions-layer.cpp",
+  "section": "Layer",
+  "desc": "Delete the current layer"
+ },
+ {
+  "name": "layer-duplicate",
+  "scope": "win",
+  "kind": "none",
+  "ptype": "",
+  "file": "actions-layer.cpp",
+  "section": "Layer",
+  "desc": "Duplicate the current layer"
+ },
+ {
+  "name": "layer-from-group",
+  "scope": "win",
+  "kind": "none",
+  "ptype": "",
+  "file": "actions-layer.cpp",
+  "section": "Layer",
+  "desc": "Convert the group to a layer"
+ },
+ {
+  "name": "layer-hide-all",
+  "scope": "win",
+  "kind": "none",
+  "ptype": "",
+  "file": "actions-layer.cpp"
+ },
+ {
+  "name": "layer-hide-toggle",
+  "scope": "win",
+  "kind": "none",
+  "ptype": "",
+  "file": "actions-layer.cpp",
+  "section": "Layer",
+  "desc": "Toggle visibility of current layer"
+ },
+ {
+  "name": "layer-hide-toggle-others",
+  "scope": "win",
+  "kind": "none",
+  "ptype": "",
+  "file": "actions-layer.cpp"
+ },
+ {
+  "name": "layer-lock-all",
+  "scope": "win",
+  "kind": "none",
+  "ptype": "",
+  "file": "actions-layer.cpp"
+ },
+ {
+  "name": "layer-lock-toggle",
+  "scope": "win",
+  "kind": "none",
+  "ptype": "",
+  "file": "actions-layer.cpp",
+  "section": "Layer",
+  "desc": "Toggle lock on current layer"
+ },
+ {
+  "name": "layer-lock-toggle-others",
+  "scope": "win",
+  "kind": "none",
+  "ptype": "",
+  "file": "actions-layer.cpp"
+ },
+ {
+  "name": "layer-lower",
+  "scope": "win",
+  "kind": "none",
+  "ptype": "",
+  "file": "actions-layer.cpp",
+  "section": "Layer",
+  "desc": "Lower the current layer"
+ },
+ {
+  "name": "layer-new",
+  "scope": "win",
+  "kind": "none",
+  "ptype": "",
+  "file": "actions-layer.cpp",
+  "section": "Layer",
+  "desc": "Create a new layer"
+ },
+ {
+  "name": "layer-new-above",
+  "scope": "win",
+  "kind": "none",
+  "ptype": "",
+  "file": "actions-layer.cpp",
+  "section": "Layer",
+  "desc": "Create a new layer above current"
+ },
+ {
+  "name": "layer-next",
+  "scope": "win",
+  "kind": "none",
+  "ptype": "",
+  "file": "actions-layer.cpp",
+  "section": "Layer",
+  "desc": "Switch to the layer below the current"
+ },
+ {
+  "name": "layer-previous",
+  "scope": "win",
+  "kind": "none",
+  "ptype": "",
+  "file": "actions-layer.cpp",
+  "section": "Layer",
+  "desc": "Switch to the layer above the current"
+ },
+ {
+  "name": "layer-raise",
+  "scope": "win",
+  "kind": "none",
+  "ptype": "",
+  "file": "actions-layer.cpp",
+  "section": "Layer",
+  "desc": "Raise the current layer"
+ },
+ {
+  "name": "layer-rename",
+  "scope": "win",
+  "kind": "none",
+  "ptype": "",
+  "file": "actions-layer.cpp",
+  "section": "Layer",
+  "desc": "Rename the current layer"
+ },
+ {
+  "name": "layer-to-group",
+  "scope": "win",
+  "kind": "none",
+  "ptype": "",
+  "file": "actions-layer.cpp",
+  "section": "Layer",
+  "desc": "Convert the current layer to a group"
+ },
+ {
+  "name": "layer-top",
+  "scope": "win",
+  "kind": "none",
+  "ptype": "",
+  "file": "actions-layer.cpp",
+  "section": "Layer",
+  "desc": "Raise the current layer to the top"
+ },
+ {
+  "name": "layer-unhide-all",
+  "scope": "win",
+  "kind": "none",
+  "ptype": "",
+  "file": "actions-layer.cpp"
+ },
+ {
+  "name": "layer-unlock-all",
+  "scope": "win",
+  "kind": "none",
+  "ptype": "",
+  "file": "actions-layer.cpp"
+ },
+ {
+  "name": "node-align-horizontal",
+  "scope": "win",
+  "kind": "param",
+  "ptype": "String",
+  "file": "actions-node-align.cpp",
+  "section": "Node",
+  "desc": "Align selected nodes horizontally; usage [last|first|middle|min|max|pref]"
+ },
+ {
+  "name": "node-align-vertical",
+  "scope": "win",
+  "kind": "param",
+  "ptype": "String",
+  "file": "actions-node-align.cpp",
+  "section": "Node",
+  "desc": "Align selected nodes vertically; usage [last|first|middle|min|max|pref]"
+ },
+ {
+  "name": "node-distribute-horizontal",
+  "scope": "win",
+  "kind": "none",
+  "ptype": "",
+  "file": "actions-node-align.cpp",
+  "section": "Node",
+  "desc": "Distribute selected nodes horizontally"
+ },
+ {
+  "name": "node-distribute-vertical",
+  "scope": "win",
+  "kind": "none",
+  "ptype": "",
+  "file": "actions-node-align.cpp",
+  "section": "Node",
+  "desc": "Distribute selected nodes vertically"
+ },
+ {
+  "name": "normalize-all-paths",
+  "scope": "group",
+  "kind": "none",
+  "ptype": "",
+  "file": "actions-svg-processing.cpp"
+ },
+ {
+  "name": "page-delete",
+  "scope": "win",
+  "kind": "none",
+  "ptype": "",
+  "file": "actions-pages.cpp",
+  "section": "Page",
+  "desc": "Delete the selected page and center view on next page"
+ },
+ {
+  "name": "page-move-backward",
+  "scope": "group",
+  "kind": "none",
+  "ptype": "",
+  "file": "actions-pages.cpp"
+ },
+ {
+  "name": "page-move-forward",
+  "scope": "group",
+  "kind": "none",
+  "ptype": "",
+  "file": "actions-pages.cpp"
+ },
+ {
+  "name": "page-move-objects",
+  "scope": "group",
+  "kind": "bool",
+  "ptype": "",
+  "file": "actions-pages.cpp"
+ },
+ {
+  "name": "page-new",
+  "scope": "win",
+  "kind": "none",
+  "ptype": "",
+  "file": "actions-pages.cpp",
+  "section": "Page",
+  "desc": "Create a new page and center view on it"
+ },
+ {
+  "name": "paste",
+  "scope": "win",
+  "kind": "none",
+  "ptype": "",
+  "file": "actions-edit-window.cpp",
+  "section": "Edit",
+  "desc": "Paste objects from clipboard to mouse point, or paste text"
+ },
+ {
+  "name": "paste-in-place",
+  "scope": "win",
+  "kind": "none",
+  "ptype": "",
+  "file": "actions-edit-window.cpp",
+  "section": "Edit",
+  "desc": "Paste objects from clipboard to the original position of the copied objects"
+ },
+ {
+  "name": "paste-on-page",
+  "scope": "win",
+  "kind": "none",
+  "ptype": "",
+  "file": "actions-edit-window.cpp"
+ },
+ {
+  "name": "path-effect-parameter-next",
+  "scope": "win",
+  "kind": "none",
+  "ptype": "",
+  "file": "actions-edit-window.cpp",
+  "section": "Edit",
+  "desc": "Show next editable path effect parameter"
+ },
+ {
+  "name": "path-inset",
+  "scope": "win",
+  "kind": "none",
+  "ptype": "",
+  "file": "actions-paths.cpp",
+  "section": "Path",
+  "desc": "Inset selected paths"
+ },
+ {
+  "name": "path-inset-screen",
+  "scope": "win",
+  "kind": "param",
+  "ptype": "Double",
+  "file": "actions-paths.cpp",
+  "section": "Path",
+  "desc": "Inset selected paths by screen pixels"
+ },
+ {
+  "name": "path-offset",
+  "scope": "win",
+  "kind": "none",
+  "ptype": "",
+  "file": "actions-paths.cpp",
+  "section": "Path",
+  "desc": "Offset selected paths"
+ },
+ {
+  "name": "path-offset-dynamic",
+  "scope": "win",
+  "kind": "none",
+  "ptype": "",
+  "file": "actions-paths.cpp",
+  "section": "Path",
+  "desc": "Create a dynamic offset object"
+ },
+ {
+  "name": "path-offset-linked",
+  "scope": "win",
+  "kind": "none",
+  "ptype": "",
+  "file": "actions-paths.cpp",
+  "section": "Path",
+  "desc": "Create a dynamic offset object linked to the original path"
+ },
+ {
+  "name": "path-offset-screen",
+  "scope": "win",
+  "kind": "param",
+  "ptype": "Double",
+  "file": "actions-paths.cpp",
+  "section": "Path",
+  "desc": "Offset selected paths by screen pixels"
+ },
+ {
+  "name": "path-reverse",
+  "scope": "win",
+  "kind": "none",
+  "ptype": "",
+  "file": "actions-paths.cpp",
+  "section": "Path",
+  "desc": "Reverse the direction of selected paths (useful for flipping markers)"
+ },
+ {
+  "name": "prune-inkscape-namespaces",
+  "scope": "group",
+  "kind": "none",
+  "ptype": "",
+  "file": "actions-svg-processing.cpp"
+ },
+ {
+  "name": "prune-proprietary-namespaces",
+  "scope": "group",
+  "kind": "none",
+  "ptype": "",
+  "file": "actions-svg-processing.cpp"
+ },
+ {
+  "name": "redo",
+  "scope": "group",
+  "kind": "none",
+  "ptype": "",
+  "file": "actions-undo-document.cpp"
+ },
+ {
+  "name": "remove-all-transforms",
+  "scope": "group",
+  "kind": "none",
+  "ptype": "",
+  "file": "actions-svg-processing.cpp"
+ },
+ {
+  "name": "remove-marker-context-paint",
+  "scope": "group",
+  "kind": "none",
+  "ptype": "",
+  "file": "actions-svg-processing.cpp"
+ },
+ {
+  "name": "reverse-auto-start-markers",
+  "scope": "group",
+  "kind": "none",
+  "ptype": "",
+  "file": "actions-svg-processing.cpp"
+ },
+ {
+  "name": "select-all-layers",
+  "scope": "win",
+  "kind": "none",
+  "ptype": "",
+  "file": "actions-selection-window.cpp",
+  "section": "Select",
+  "desc": "Select all objects in all visible and unlocked layers"
+ },
+ {
+  "name": "select-invert-all",
+  "scope": "win",
+  "kind": "none",
+  "ptype": "",
+  "file": "actions-selection-window.cpp",
+  "section": "Select",
+  "desc": "Invert selection in all visible and unlocked layers"
+ },
+ {
+  "name": "select-none",
+  "scope": "win",
+  "kind": "none",
+  "ptype": "",
+  "file": "actions-selection-window.cpp",
+  "section": "Select",
+  "desc": "Deselect any selected objects or nodes"
+ },
+ {
+  "name": "select-same-fill",
+  "scope": "win",
+  "kind": "none",
+  "ptype": "",
+  "file": "actions-selection-window.cpp",
+  "section": "Select",
+  "desc": "Select all objects with the same fill as the selected objects"
+ },
+ {
+  "name": "select-same-fill-and-stroke",
+  "scope": "win",
+  "kind": "none",
+  "ptype": "",
+  "file": "actions-selection-window.cpp",
+  "section": "Select",
+  "desc": "Select all objects with the same fill and stroke as the selected objects"
+ },
+ {
+  "name": "select-same-object-type",
+  "scope": "win",
+  "kind": "none",
+  "ptype": "",
+  "file": "actions-selection-window.cpp",
+  "section": "Select",
+  "desc": "Select all objects with the same object type (rect, arc, text, path, bitmap etc) as the selected objects"
+ },
+ {
+  "name": "select-same-stroke-color",
+  "scope": "win",
+  "kind": "none",
+  "ptype": "",
+  "file": "actions-selection-window.cpp",
+  "section": "Select",
+  "desc": "Select all objects with the same stroke as the selected objects"
+ },
+ {
+  "name": "select-same-stroke-style",
+  "scope": "win",
+  "kind": "none",
+  "ptype": "",
+  "file": "actions-selection-window.cpp",
+  "section": "Select",
+  "desc": "Select all objects with the same stroke style (width, dash, markers) as the selected objects"
+ },
+ {
+  "name": "selection-group-enter",
+  "scope": "win",
+  "kind": "none",
+  "ptype": "",
+  "file": "actions-layer.cpp",
+  "section": "Select",
+  "desc": "Enter group"
+ },
+ {
+  "name": "selection-group-exit",
+  "scope": "win",
+  "kind": "none",
+  "ptype": "",
+  "file": "actions-layer.cpp",
+  "section": "Select",
+  "desc": "Exit group"
+ },
+ {
+  "name": "selection-move-to-layer",
+  "scope": "win",
+  "kind": "none",
+  "ptype": "",
+  "file": "actions-layer.cpp",
+  "section": "Layer",
+  "desc": "Move selection to layer"
+ },
+ {
+  "name": "selection-move-to-layer-above",
+  "scope": "win",
+  "kind": "none",
+  "ptype": "",
+  "file": "actions-layer.cpp",
+  "section": "Layer",
+  "desc": "Move selection to the layer above the current"
+ },
+ {
+  "name": "selection-move-to-layer-below",
+  "scope": "win",
+  "kind": "none",
+  "ptype": "",
+  "file": "actions-layer.cpp",
+  "section": "Layer",
+  "desc": "Move selection to the layer below the current"
+ },
+ {
+  "name": "set-svg-version-1",
+  "scope": "group",
+  "kind": "none",
+  "ptype": "",
+  "file": "actions-svg-processing.cpp"
+ },
+ {
+  "name": "set-svg-version-2",
+  "scope": "group",
+  "kind": "none",
+  "ptype": "",
+  "file": "actions-svg-processing.cpp"
+ },
+ {
+  "name": "shape-builder-mode",
+  "scope": "win",
+  "kind": "radio-i",
+  "ptype": "",
+  "file": "actions-paths.cpp"
+ },
+ {
+  "name": "shape-builder-replace",
+  "scope": "win",
+  "kind": "bool",
+  "ptype": "",
+  "file": "actions-paths.cpp",
+  "section": "Path",
+  "desc": "Remove selected objects when shape building is completed"
+ },
+ {
+  "name": "tool-switch",
+  "scope": "win",
+  "kind": "radio-s",
+  "ptype": "",
+  "file": "actions-tools.cpp"
+ },
+ {
+  "name": "tool-toggle",
+  "scope": "win",
+  "kind": "radio-s",
+  "ptype": "",
+  "file": "actions-tools.cpp"
+ },
+ {
+  "name": "transform-grow-screen",
+  "scope": "win",
+  "kind": "param",
+  "ptype": "Double",
+  "file": "actions-transform.cpp",
+  "section": "Transform",
+  "desc": "Grow/shrink selected objects relative to zoom level"
+ },
+ {
+  "name": "transform-rotate-screen",
+  "scope": "win",
+  "kind": "param",
+  "ptype": "Double",
+  "file": "actions-transform.cpp",
+  "section": "Transform",
+  "desc": "Rotate selected objects relative to zoom level"
+ },
+ {
+  "name": "undo",
+  "scope": "group",
+  "kind": "none",
+  "ptype": "",
+  "file": "actions-undo-document.cpp"
+ },
+ {
+  "name": "vacuum-defs",
+  "scope": "group",
+  "kind": "none",
+  "ptype": "",
+  "file": "actions-svg-processing.cpp"
+ },
+ {
+  "name": "view-focus-toggle",
+  "scope": "win",
+  "kind": "none",
+  "ptype": "",
+  "file": "actions-view-mode.cpp",
+  "section": "Canvas Display",
+  "desc": "Remove excess toolbars to focus on drawing"
+ },
+ {
+  "name": "view-full-screen-focus",
+  "scope": "win",
+  "kind": "none",
+  "ptype": "",
+  "file": "actions-view-mode.cpp",
+  "section": "Canvas Display",
+  "desc": "Stretch this document window to full screen"
+ },
+ {
+  "name": "view-fullscreen",
+  "scope": "win",
+  "kind": "none",
+  "ptype": "",
+  "file": "actions-view-mode.cpp",
+  "section": "Canvas Display",
+  "desc": "Stretch this document window to full screen"
+ },
+ {
+  "name": "window-new",
+  "scope": "win",
+  "kind": "none",
+  "ptype": "",
+  "file": "actions-view-window.cpp",
+  "section": "View",
+  "desc": "Open a new window with the same document"
+ },
+ {
+  "name": "window-next",
+  "scope": "win",
+  "kind": "none",
+  "ptype": "",
+  "file": "actions-view-window.cpp",
+  "section": "View",
+  "desc": "Switch to the next document window"
+ },
+ {
+  "name": "window-previous",
+  "scope": "win",
+  "kind": "none",
+  "ptype": "",
+  "file": "actions-view-window.cpp",
+  "section": "View",
+  "desc": "Switch to the previous document window"
+ }
+]

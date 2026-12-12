@@ -1,0 +1,14 @@
+{
+  "servers": {
+    "creative-inkscape": {
+      "type": "stdio",
+      "command": "python3",
+      "args": [
+        "${workspaceFolder}/tools/site_mcp/bridge.py",
+        "client",
+        "--socket",
+        "/run/creative/mcp.sock"
+      ]
+    }
+  }
+}
