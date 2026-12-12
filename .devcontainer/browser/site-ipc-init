@@ -1,0 +1,8 @@
+#!/usr/bin/with-contenv bash
+set -eu
+mkdir -p /run/creative
+chown abc:abc /run/creative
+chmod 700 /run/creative
+
+# Configure only the optional assistant URL; the native app keeps its normal login.
+python3 /opt/creative/web-ui/install.py --configure

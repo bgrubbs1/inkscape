@@ -1,0 +1,9 @@
+{
+  "name": "Inkscape",
+  "version": "1.4.2",
+  "tagline": "Draw. Shape. Export.",
+  "intro": "The full Inkscape interface, available in a private browser session. Create vector artwork, refine paths and work with editable SVG documents in the native editor.",
+  "format": ".svg",
+  "accent": "#bdb0ff",
+  "tint": "#242039"
+}

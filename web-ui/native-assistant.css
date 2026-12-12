@@ -1,0 +1,15 @@
+#native-assistant-launcher,#native-assistant-panel{font:13px/1.45 system-ui,sans-serif;color:#e8e8e8;box-sizing:border-box;position:fixed;right:16px;z-index:100001}
+#native-assistant-launcher{bottom:46px;border:1px solid #777;border-radius:5px;background:#333;box-shadow:0 3px 12px #0005;padding:7px 12px;cursor:pointer}
+#native-assistant-launcher:focus-visible,#native-assistant-panel :focus-visible{outline:2px solid #8db9ff;outline-offset:3px}
+#native-assistant-panel{bottom:90px;width:min(310px,calc(100vw - 32px));max-height:calc(100dvh - 115px);overflow:auto;background:#2c2c2c;border:1px solid #666;border-radius:6px;box-shadow:0 8px 28px #0007;padding:0}
+#native-assistant-panel[hidden]{display:none!important}
+#native-assistant-panel [hidden]{display:none!important}
+#native-assistant-panel header{display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid #505050;padding:10px 12px}
+#native-assistant-panel h2{font:600 13px system-ui,sans-serif;margin:0;color:#eee}
+#native-assistant-close{border:0;background:none;color:#ddd;font-size:20px;line-height:20px;cursor:pointer;padding:0 3px}
+#native-assistant-panel .native-assistant-body{padding:12px}
+#native-assistant-panel p{margin:0 0 12px;color:#c5c5c5;font:13px/1.45 system-ui,sans-serif}
+#native-assistant-panel a{color:#ddd;text-underline-offset:3px;font:13px/1.45 system-ui,sans-serif}
+#native-assistant-panel .native-assistant-open{display:block;background:#454545;border:1px solid #777;border-radius:4px;padding:8px 12px;color:#fff;text-decoration:none;text-align:center;margin-bottom:12px}
+#native-assistant-panel .native-assistant-note{font-size:11px;color:#aaa;margin:12px 0 0}
+@media(max-width:500px){#native-assistant-launcher{right:10px;bottom:42px;padding:6px 10px}#native-assistant-panel{right:10px;bottom:82px}}

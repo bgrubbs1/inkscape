@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 360" width="1200" height="360"
+     role="img" aria-label="Two overlapping shapes are merged, optimised and exported by three tool calls, with every Inkscape result verified.">
+  <style>
+    .panel { fill: #161b22; }
+    .card  { fill: #21262d; stroke: #30363d; stroke-width: 1; }
+    .frame { fill: #0d1117; stroke: #30363d; stroke-width: 1; }
+    .h     { font: 600 15px "Segoe UI", system-ui, sans-serif; fill: #e6edf3; }
+    .m     { font: 400 13px "Segoe UI", system-ui, sans-serif; fill: #8b949e; }
+    .code  { font: 500 14px "Cascadia Mono", Consolas, monospace; fill: #79c0ff; }
+    .num   { font: 400 12px "Cascadia Mono", Consolas, monospace; fill: #8b949e; }
+    .ok    { font: 500 12px "Segoe UI", system-ui, sans-serif; fill: #3fb950; }
+    .arrow { stroke: #484f58; stroke-width: 2; fill: none; }
+  </style>
+
+  <rect class="panel" width="1200" height="360" rx="10"/>
+
+  <!-- ── left: the source document ─────────────────────────────── -->
+  <text class="h" x="56" y="52">Source</text>
+  <text class="m" x="56" y="72">two overlapping shapes</text>
+  <rect class="frame" x="56" y="88" width="196" height="196" rx="8"/>
+  <g transform="translate(74,106) scale(0.65)">
+    <circle cx="95" cy="120" r="62" fill="#3d5afe" opacity="0.85"/>
+    <rect x="105" y="58" width="124" height="124" rx="14" fill="#00bfa5" opacity="0.85"/>
+  </g>
+  <text class="num" x="56" y="306">941 bytes</text>
+
+  <path class="arrow" d="M 272 186 L 322 186"/>
+  <path class="arrow" d="M 314 180 L 322 186 L 314 192"/>
+
+  <!-- ── centre: the three calls ───────────────────────────────── -->
+  <text class="h" x="344" y="52">Three tool calls</text>
+  <text class="m" x="344" y="72">named &lt;group&gt;_&lt;action&gt;</text>
+
+  <rect class="card" x="344" y="88" width="330" height="56" rx="6"/>
+  <text class="code" x="364" y="113">path_boolean</text>
+  <text class="m"    x="364" y="132">operation: union</text>
+
+  <rect class="card" x="344" y="158" width="330" height="56" rx="6"/>
+  <text class="code" x="364" y="183">svg_optimize</text>
+  <text class="m"    x="364" y="202">prunes the unused gradient</text>
+
+  <rect class="card" x="344" y="228" width="330" height="56" rx="6"/>
+  <text class="code" x="364" y="253">export_file</text>
+  <text class="m"    x="364" y="272">dpi: 192</text>
+
+  <path class="arrow" d="M 694 186 L 744 186"/>
+  <path class="arrow" d="M 736 180 L 744 186 L 736 192"/>
+
+  <!-- ── right: the real result ────────────────────────────────── -->
+  <text class="h" x="766" y="52">Result</text>
+  <text class="m" x="766" y="72">one merged path</text>
+  <rect class="frame" x="766" y="88" width="196" height="196" rx="8"/>
+  <g transform="translate(784,106) scale(0.65)">
+    <path fill="#3d5afe"
+          d="M 95 58 A 62 62 0 0 0 33 120 A 62 62 0 0 0 95 182 A 62 62 0 0 0 111.422 179.785
+             C 113.604 181.187 116.203 182 119 182 L 215 182 C 222.756 182 229 175.756 229 168
+             L 229 72 C 229 64.244 222.756 58 215 58 L 119 58 C 116.203 58 113.604 58.813
+             111.422 60.215 A 62 62 0 0 0 95 58 z"/>
+  </g>
+  <text class="num" x="766" y="306">475 bytes, 49.5% smaller</text>
+
+  <!-- ── verification strip ────────────────────────────────────── -->
+  <rect class="card" x="1002" y="88" width="142" height="196" rx="8"/>
+  <text class="h"  x="1022" y="116">Verified</text>
+  <text class="ok" x="1022" y="146">stderr checked</text>
+  <text class="ok" x="1022" y="172">output exists</text>
+  <text class="ok" x="1022" y="198">non-empty</text>
+  <text class="ok" x="1022" y="224">freshly written</text>
+  <text class="m"  x="1022" y="256">after every</text>
+  <text class="m"  x="1022" y="272">Inkscape call</text>
+</svg>

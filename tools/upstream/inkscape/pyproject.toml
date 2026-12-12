@@ -1,0 +1,56 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "inkscape-mcp-server"
+description = "A dependency-free MCP server that drives Inkscape, and verifies what it did."
+readme = "README.md"
+license = { file = "LICENSE" }
+requires-python = ">=3.9"
+authors = [{ name = "Code & Crypto" }]
+keywords = ["mcp", "inkscape", "svg", "vector", "graphics", "model-context-protocol",
+            "claude", "llm", "agent", "design", "automation"]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Environment :: Console",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.9",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Topic :: Multimedia :: Graphics :: Editors :: Vector-Based",
+    "Topic :: Software Development :: Libraries :: Python Modules",
+]
+
+# Deliberately empty, and it is a feature rather than an omission: every capability
+# here has a standard-library route. Inkscape itself is the only requirement, and it
+# is an external binary, not a Python package.
+dependencies = []
+
+# Read from inkscape_mcp/config.py so the version has exactly one source of truth.
+dynamic = ["version"]
+
+[project.urls]
+Homepage = "https://github.com/code-and-crypto/inkscape-mcp-server"
+Documentation = "https://github.com/code-and-crypto/inkscape-mcp-server/blob/main/docs/tool-reference.md"
+Issues = "https://github.com/code-and-crypto/inkscape-mcp-server/issues"
+
+[project.scripts]
+inkscape-mcp-server = "inkscape_mcp.__main__:main"
+
+[tool.setuptools.dynamic]
+version = { attr = "inkscape_mcp.SERVER_VERSION" }
+
+[tool.setuptools.packages.find]
+include = ["inkscape_mcp*"]
+
+# The action registry and its version stamp are data, not code, so they are not
+# picked up automatically. Without this, an installed copy loses scope checking and
+# action_find entirely.
+[tool.setuptools.package-data]
+inkscape_mcp = ["data/*.json", "data/.actions_version"]

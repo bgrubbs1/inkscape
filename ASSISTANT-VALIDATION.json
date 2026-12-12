@@ -1,0 +1,17 @@
+{
+  "schema_version": 1,
+  "app": "inkscape",
+  "variant": "copilot",
+  "personal_account": "bgrubbs1",
+  "native_workflow": {
+    "copilot_tool": "server_info operation=selftest require_inkscape=true",
+    "copilot_result": "PASS; 6 of 6 native self-test checks",
+    "native_acceptance": "PASS",
+    "tools_discovered": 23,
+    "synthetic_workflow": "circle/rectangle path union; saved SVG; 160x120 PNG export; SVG reopened and union observed in native GUI",
+    "compact_workspace_popup": "Opened from native launcher; chat maximized and input visible"
+  },
+  "copilot_verification": "Live official personal client, explicit Allow Once approval, native tool response checked",
+  "scope": "Recorded native workflows plus bounded read-only Copilot calls. No exhaustive upstream feature test or model-driven editing test. No internal work service was contacted.",
+  "verified_at": "2026-12-12T14:00:40.671367-05:00"
+}

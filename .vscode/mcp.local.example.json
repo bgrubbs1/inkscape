@@ -1,0 +1,23 @@
+{
+  "servers": {
+    "creative-inkscape": {
+      "type": "stdio",
+      "command": "docker",
+      "args": [
+        "compose",
+        "--project-directory",
+        "${workspaceFolder}",
+        "-f",
+        "${workspaceFolder}/.devcontainer/browser/compose.yaml",
+        "exec",
+        "-T",
+        "--user",
+        "abc",
+        "desktop",
+        "/usr/bin/python3",
+        "/opt/creative/launch.py",
+        "inkscape"
+      ]
+    }
+  }
+}

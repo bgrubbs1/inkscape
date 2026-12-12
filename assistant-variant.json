@@ -1,0 +1,7 @@
+{
+  "app": "inkscape",
+  "variant": "copilot",
+  "base_branch": "web-app",
+  "live_assistant_tested": true,
+  "automatic_tool_approval": false
+}

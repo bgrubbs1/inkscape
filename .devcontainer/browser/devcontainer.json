@@ -1,0 +1,54 @@
+{
+  "name": "Inkscape Web + Copilot",
+  "dockerComposeFile": "compose.yaml",
+  "service": "workspace",
+  "workspaceFolder": "/workspace",
+  "remoteUser": "vscode",
+  "updateRemoteUserUID": false,
+  "runServices": [
+    "desktop",
+    "workspace"
+  ],
+  "shutdownAction": "stopCompose",
+  "forwardPorts": [
+    3000
+  ],
+  "portsAttributes": {
+    "3000": {
+      "label": "Inkscape browser editor",
+      "onAutoForward": "openBrowser",
+      "protocol": "http"
+    }
+  },
+  "otherPortsAttributes": {
+    "onAutoForward": "ignore"
+  },
+  "hostRequirements": {
+    "cpus": 2,
+    "memory": "8gb",
+    "storage": "32gb"
+  },
+  "postCreateCommand": "python3 .devcontainer/browser/setup.py",
+  "customizations": {
+    "vscode": {
+      "settings": {
+        "remote.autoForwardPorts": false,
+        "chat.disableAIFeatures": false,
+        "workbench.secondarySideBar.defaultVisibility": "maximized"
+      },
+      "extensions": [
+        "GitHub.copilot",
+        "GitHub.copilot-chat"
+      ]
+    },
+    "codespaces": {
+      "openFiles": [
+        "ASSISTANT-VARIANT.md"
+      ]
+    }
+  },
+  "postStartCommand": "python3 .devcontainer/browser/setup.py",
+  "remoteEnv": {
+    "PYTHONDONTWRITEBYTECODE": "1"
+  }
+}
