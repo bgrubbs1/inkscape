@@ -37,6 +37,8 @@ xml = root / 'packages/libxml2.sh'
 text = xml.read_text().replace('#!/bin/sh\ncase "$1" in', '#!/bin/sh\nprefix=$(CDPATH= cd -- "$(dirname -- "$0")/.." && pwd)\ncase "$1" in')
 text = text.replace('/home/jake/reversing/inkscape/build/sysroot', '$prefix')
 xml.write_text(text)
+potrace = root / 'packages/potrace.sh'
+potrace.write_text(potrace.read_text().replace('https://potrace.sourceforge.net/download/potrace-$VER.tar.gz', 'https://potrace.sourceforge.net/download/$VER/potrace-$VER.tar.gz'))
 dconv = root / 'packages/dconv.sh'
 text = dconv.read_text().replace('extract_auto "double-conversion-$VER.tar.gz"', 'extract_auto "v$VER.tar.gz"')
 # Its CMake install provides CMake metadata, but the port consumes pkg-config.
