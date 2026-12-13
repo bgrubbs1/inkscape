@@ -5,7 +5,7 @@
   "application": "Inkscape 1.4.4",
   "emscripten": "6.0.6",
   "original_artifact_checksums": "passed",
-  "browser_and_copilot_acceptance": "pending",
+  "browser_and_copilot_acceptance": "passed named public photo import, native transform, vector creation, actual window PNG, SVG save/change/reopen and full browser reload persistence; see browser-status.json",
   "compiled_files": {
     "inkscape.wasm": {
       "bytes": 44970726,

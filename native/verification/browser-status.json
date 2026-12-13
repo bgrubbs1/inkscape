@@ -1,0 +1,59 @@
+{
+  "application": "Inkscape 1.4.4",
+  "runtime": "client-side WebAssembly, GTK Broadway in-memory transport",
+  "official_personal_copilot": "connected and tested",
+  "native_interface_rendered": true,
+  "public_photo_import": {
+    "passed": true,
+    "width": 1024,
+    "height": 693,
+    "bytes": 20170,
+    "sha256": "d5a4bf466265ad6abed79a622bb2db634920250bfcd647c3e0aa26f82e2af423"
+  },
+  "native_edit_roundtrip": {
+    "passed": true,
+    "saved_position_x": 20,
+    "unsaved_position_x": 100,
+    "restored_native_toolbar_x": 20,
+    "y": 0,
+    "width": 1024,
+    "height": 693,
+    "name": "public-duck-inkscape-roundtrip-20261213.svg",
+    "bytes": 27756,
+    "save_sha256": "8438461c5f3ac049fee70badd62d7c994998b6fdd111ddab3865c2f5aab7b198",
+    "open_sha256": "8438461c5f3ac049fee70badd62d7c994998b6fdd111ddab3865c2f5aab7b198"
+  },
+  "prompt_vector_creation": {
+    "passed": true,
+    "name": "copilot-valve-demo-20261213.svg",
+    "width": 600,
+    "height": 400,
+    "bytes": 1713,
+    "save_sha256": "43cb8d8dfb5e7f07d2cd6d9c5ccecffd8f7fa5fc21f5959f6387b07f559bee21",
+    "reload_sha256": "43cb8d8dfb5e7f07d2cd6d9c5ccecffd8f7fa5fc21f5959f6387b07f559bee21",
+    "named_elements": [
+      "valve-body",
+      "valve-stem",
+      "handwheel-rim",
+      "handwheel-spokes",
+      "valve-label"
+    ],
+    "actual_window_viewed_by_copilot": true
+  },
+  "browser_reload_persistence": {
+    "passed": true,
+    "method": "full official browser editor reload, fresh native application instance, list saved projects, reopen both SVGs, inspect and view via approved personal Copilot tools",
+    "photo_reload_sha256": "8438461c5f3ac049fee70badd62d7c994998b6fdd111ddab3865c2f5aab7b198",
+    "valve_reload_sha256": "43cb8d8dfb5e7f07d2cd6d9c5ccecffd8f7fa5fc21f5959f6387b07f559bee21"
+  },
+  "production_ready": false,
+  "date": "2026-12-13",
+  "native_status_bar_visible_above_connection_bar": true,
+  "extension_version": "0.1.0",
+  "limitations": [
+    "Tested with one public photo and one simple editable vector drawing; no complete feature parity claim",
+    "Python extensions, PDF import and printing are excluded by the upstream browser port",
+    "Browser storage is device/profile specific; clearing site data removes local copies",
+    "No calibrated engineering dimensions and no integrated 3D reconstruction"
+  ]
+}
