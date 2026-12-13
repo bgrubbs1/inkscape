@@ -63,6 +63,16 @@ for section in sections:
 if removed not in (0, 5):
     raise RuntimeError(f'Expected five duplicate GTK interface hunks, found {removed}')
 patch.write_text(''.join(result))
+# Targeted library builds also need the installed gettext catalogs. GTK has
+# both po/ and po-properties/ catalogs; build those without linking its tools.
+for package in (root / 'packages').glob('*.sh'):
+    text = package.read_text()
+    def catalogs(match):
+        directory = match.group(1)
+        command = f'''ninja -C "{directory}" -t targets all | sed -n 's|^\\(po[^/]*/.*\\.mo\\): .*|\\1|p' | xargs -r ninja -C "{directory}" -j 2\n'''
+        return command + match.group(0)
+    text = re.sub(r'meson install -C "(\$BUILD/[^"\n]+)" --no-rebuild', catalogs, text)
+    package.write_text(text)
 PY
 cd "$BUILD_ROOT/source"
 # Upstream's dependency list omits this required first archive.
