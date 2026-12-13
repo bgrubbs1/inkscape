@@ -1,0 +1,24 @@
+{
+  "workflow_run": "https://github.com/bgrubbs1/inkscape/actions/runs/49129600332",
+  "compiled_source_commit": "32d5ab1",
+  "upstream_port_commit": "66d650d438d2a42e3aa2dd865ec5c729749acce6",
+  "application": "Inkscape 1.4.4",
+  "emscripten": "6.0.6",
+  "original_artifact_checksums": "passed",
+  "browser_and_copilot_acceptance": "passed named public photo import, native transform, vector creation, actual window PNG, SVG save/change/reopen and full browser reload persistence; see browser-status.json",
+  "compiled_files": {
+    "inkscape.wasm": {
+      "bytes": 44970726,
+      "sha256": "70e58a37822a9ce2a1cdd9da8a458bb937ff7c3321f2505756cf8f4c8d29b9c0"
+    },
+    "inkscape.data": {
+      "bytes": 47508755,
+      "sha256": "effec77fc5d01d662c45ea013ba90516736443d95f85feb37afbb59b43c1b5e8"
+    },
+    "inkscape.js": {
+      "bytes": 10687197,
+      "sha256": "92bed17570720b24b44d98e16d0fa8bec1511274b776dcd80661aeaf0f617e39"
+    }
+  },
+  "bridge_note": "Post-build bridge update adds checked public-photo import; native application binary unchanged."
+}

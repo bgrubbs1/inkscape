@@ -1,0 +1,1 @@
+https://github.com/JakeTrock/inkscape-wasm/tree/66d650d438d2a42e3aa2dd865ec5c729749acce6
