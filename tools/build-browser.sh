@@ -38,7 +38,22 @@ text = xml.read_text().replace('#!/bin/sh\ncase "$1" in', '#!/bin/sh\nprefix=$(C
 text = text.replace('/home/jake/reversing/inkscape/build/sysroot', '$prefix')
 xml.write_text(text)
 dconv = root / 'packages/dconv.sh'
-dconv.write_text(dconv.read_text().replace('extract_auto "double-conversion-$VER.tar.gz"', 'extract_auto "v$VER.tar.gz"'))
+text = dconv.read_text().replace('extract_auto "double-conversion-$VER.tar.gz"', 'extract_auto "v$VER.tar.gz"')
+# Its CMake install provides CMake metadata, but the port consumes pkg-config.
+metadata = r'''cat > "$SYSROOT/lib/pkgconfig/double-conversion.pc" <<EOF
+prefix=$SYSROOT
+libdir=\${prefix}/lib
+includedir=\${prefix}/include
+Name: double-conversion
+Description: Binary-decimal conversion library
+Version: $VER
+Libs: -L\${libdir} -ldouble-conversion
+Cflags: -I\${includedir}
+EOF
+'''
+if metadata not in text:
+    text = text.replace('wasmtest dconv', metadata + 'wasmtest dconv')
+dconv.write_text(text)
 pixbuf = root / 'packages/gdk-pixbuf.sh'
 pixbuf.write_text(pixbuf.read_text().replace(
     '-j 2 gdk-pixbuf/libgdk_pixbuf-2.0.a',
