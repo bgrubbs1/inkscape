@@ -37,6 +37,8 @@ xml = root / 'packages/libxml2.sh'
 text = xml.read_text().replace('#!/bin/sh\ncase "$1" in', '#!/bin/sh\nprefix=$(CDPATH= cd -- "$(dirname -- "$0")/.." && pwd)\ncase "$1" in')
 text = text.replace('/home/jake/reversing/inkscape/build/sysroot', '$prefix')
 xml.write_text(text)
+dconv = root / 'packages/dconv.sh'
+dconv.write_text(dconv.read_text().replace('extract_auto "double-conversion-$VER.tar.gz"', 'extract_auto "v$VER.tar.gz"'))
 pixbuf = root / 'packages/gdk-pixbuf.sh'
 pixbuf.write_text(pixbuf.read_text().replace(
     '-j 2 gdk-pixbuf/libgdk_pixbuf-2.0.a',
