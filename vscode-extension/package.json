@@ -1,0 +1,190 @@
+{
+  "name": "inkscape-browser-editor",
+  "displayName": "Inkscape Browser Editor",
+  "description": "Open browser-native Inkscape inside the repository editor.",
+  "version": "0.1.0",
+  "publisher": "bgrubbs1",
+  "license": "GPL-2.0-or-later",
+  "engines": {
+    "vscode": "^1.105.0"
+  },
+  "categories": [
+    "Other"
+  ],
+  "browser": "./extension.js",
+  "main": "./extension.js",
+  "extensionKind": [
+    "ui",
+    "workspace"
+  ],
+  "capabilities": {
+    "virtualWorkspaces": true,
+    "untrustedWorkspaces": {
+      "supported": false,
+      "description": "Document control requires a trusted workspace."
+    }
+  },
+  "contributes": {
+    "commands": [
+      {
+        "command": "inkscapeBrowser.open",
+        "title": "Inkscape: Open Browser Editor",
+        "icon": "$(preview)"
+      }
+    ],
+    "languageModelTools": [
+      {
+        "name": "browser_inkscape_inspect",
+        "toolReferenceName": "browserInkscapeScene",
+        "displayName": "Inspect Browser Inkscape",
+        "userDescription": "Inspect Browser Inkscape",
+        "modelDescription": "Read the current SVG document exported by the real WebAssembly Inkscape instance. Returns dimensions, element IDs, geometry and styles. Use this browser instance when connected.",
+        "canBeReferencedInPrompt": true,
+        "icon": "$(preview)",
+        "when": "inkscapeBrowser.connected",
+        "inputSchema": {
+          "type": "object",
+          "properties": {},
+          "additionalProperties": false
+        }
+      },
+      {
+        "name": "browser_inkscape_view",
+        "toolReferenceName": "browserInkscapeView",
+        "displayName": "See Browser Inkscape",
+        "userDescription": "See Browser Inkscape",
+        "modelDescription": "Return an actual PNG image of the connected browser Inkscape canvas. Use this to visually verify modeling changes. The image excludes the surrounding editor and Copilot pane.",
+        "canBeReferencedInPrompt": true,
+        "icon": "$(preview)",
+        "when": "inkscapeBrowser.connected",
+        "inputSchema": {
+          "type": "object",
+          "properties": {},
+          "additionalProperties": false
+        }
+      },
+      {
+        "name": "browser_inkscape_actions",
+        "toolReferenceName": "browserInkscapeActions",
+        "displayName": "Run Browser Inkscape Actions",
+        "userDescription": "Edit Browser Inkscape",
+        "modelDescription": "Run native Inkscape edit actions on the current browser document. Use selection and object/path actions, separated by semicolons. File and export operations use their separate tools. Inspect and view afterward; a failed action may leave earlier changes applied.",
+        "canBeReferencedInPrompt": true,
+        "icon": "$(preview)",
+        "when": "inkscapeBrowser.connected",
+        "inputSchema": {
+          "type": "object",
+          "properties": {
+            "actions": {
+              "type": "string",
+              "maxLength": 16000
+            }
+          },
+          "required": [
+            "actions"
+          ],
+          "additionalProperties": false
+        }
+      },
+      {
+        "name": "browser_inkscape_projects",
+        "toolReferenceName": "browserInkscapeProjects",
+        "displayName": "List Browser Inkscape Projects",
+        "userDescription": "List Browser Inkscape Projects",
+        "modelDescription": "List .blend projects saved in this browser origin. These are browser files, not repository or Codespace files.",
+        "canBeReferencedInPrompt": true,
+        "icon": "$(preview)",
+        "when": "inkscapeBrowser.connected",
+        "inputSchema": {
+          "type": "object",
+          "properties": {},
+          "additionalProperties": false
+        }
+      },
+      {
+        "name": "browser_inkscape_save",
+        "toolReferenceName": "browserInkscapeSave",
+        "displayName": "Save Browser Inkscape Project",
+        "userDescription": "Save Browser Inkscape Project",
+        "modelDescription": "Save the current document to this browser project store as SVG. Existing names need overwrite=true.",
+        "canBeReferencedInPrompt": true,
+        "icon": "$(preview)",
+        "when": "inkscapeBrowser.connected",
+        "inputSchema": {
+          "type": "object",
+          "properties": {
+            "name": {
+              "type": "string",
+              "pattern": "^[A-Za-z0-9][A-Za-z0-9 _.-]{0,79}\\.blend$",
+              "description": "Project file name ending in .svg, without folders."
+            },
+            "overwrite": {
+              "type": "boolean",
+              "default": false
+            }
+          },
+          "required": [
+            "name"
+          ],
+          "additionalProperties": false
+        }
+      },
+      {
+        "name": "browser_inkscape_open",
+        "toolReferenceName": "browserInkscapeOpen",
+        "displayName": "Open Browser Inkscape Project",
+        "userDescription": "Open Browser Inkscape Project",
+        "modelDescription": "Open a saved SVG from this browser project store. Replaces unsaved document changes; ask before replacing important work.",
+        "canBeReferencedInPrompt": true,
+        "icon": "$(preview)",
+        "when": "inkscapeBrowser.connected",
+        "inputSchema": {
+          "type": "object",
+          "properties": {
+            "name": {
+              "type": "string",
+              "pattern": "^[A-Za-z0-9][A-Za-z0-9 _.-]{0,79}\\.blend$",
+              "description": "Project file name ending in .svg, without folders."
+            }
+          },
+          "required": [
+            "name"
+          ],
+          "additionalProperties": false
+        }
+      },
+      {
+        "name": "browser_inkscape_svg",
+        "toolReferenceName": "browserInkscapeSVG",
+        "displayName": "Open SVG in Browser Inkscape",
+        "userDescription": "Replace Browser Inkscape Document",
+        "modelDescription": "Load a supplied self-contained SVG into the actual browser Inkscape GUI. Replaces the current document. Save important unsaved work first. Scripts, event handlers, foreignObject and external references are rejected.",
+        "canBeReferencedInPrompt": true,
+        "icon": "$(preview)",
+        "when": "inkscapeBrowser.connected",
+        "inputSchema": {
+          "type": "object",
+          "properties": {
+            "svg": {
+              "type": "string",
+              "maxLength": 200000
+            }
+          },
+          "required": [
+            "svg"
+          ],
+          "additionalProperties": false
+        }
+      }
+    ]
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/bgrubbs1/inkscape"
+  },
+  "files": [
+    "extension.js",
+    "README.md",
+    "COPYING"
+  ]
+}

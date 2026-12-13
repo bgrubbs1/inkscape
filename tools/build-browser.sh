@@ -61,6 +61,7 @@ test -s build/harness/inkscape.data
 test -s build/harness/inkscape.js
 mkdir -p "$REPO_ROOT/browser-build-artifact"
 cp -R build/harness/. "$REPO_ROOT/browser-build-artifact/"
+python3 "$REPO_ROOT/tools/integrate-browser.py" "$REPO_ROOT/browser-build-artifact"
 cp build/manifest.txt "$REPO_ROOT/browser-build-artifact/"
 cp build/src/inkscape-1.4.4/COPYING "$REPO_ROOT/browser-build-artifact/"
 printf '%s\n' "https://github.com/JakeTrock/inkscape-wasm/tree/$SOURCE_SHA" > "$REPO_ROOT/browser-build-artifact/SOURCE.txt"
