@@ -1,0 +1,44 @@
+#!/usr/bin/env bash
+# Usage: EMSDK_DIR=/opt/emsdk bash tools/build-browser.sh
+set -euo pipefail
+REPO_ROOT="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
+BUILD_ROOT="$REPO_ROOT/.browser-build"
+SOURCE_SHA=66d650d438d2a42e3aa2dd865ec5c729749acce6
+: "${EMSDK_DIR:?Set EMSDK_DIR to an Emscripten 6.0.6 SDK checkout}"
+export EMSDK_DIR
+mkdir -p "$BUILD_ROOT"
+if [ ! -f "$BUILD_ROOT/source.sha" ]; then
+  curl --fail --location --retry 2 "https://api.github.com/repos/JakeTrock/inkscape-wasm/tarball/$SOURCE_SHA" -o "$BUILD_ROOT/source.tar.gz"
+  mkdir -p "$BUILD_ROOT/source"
+  tar -xzf "$BUILD_ROOT/source.tar.gz" --strip-components=1 -C "$BUILD_ROOT/source"
+  printf '%s\n' "$SOURCE_SHA" > "$BUILD_ROOT/source.sha"
+fi
+test "$(cat "$BUILD_ROOT/source.sha")" = "$SOURCE_SHA"
+python3 - "$BUILD_ROOT/source" <<'PY'
+import pathlib, re, sys
+root = pathlib.Path(sys.argv[1])
+common = root / 'packages/common.sh'
+text = common.read_text()
+text = text.replace('EMSDK_DIR="/data/jake/reversing/toki/emsdk"', ': "${EMSDK_DIR:?Set EMSDK_DIR}"')
+common.write_text(text)
+# The upstream author's 64-way build exceeds the standard runner's memory.
+for file in (root / 'packages').glob('*.sh'):
+    text = re.sub(r'-j\s*64\b', '-j 2', file.read_text())
+    file.write_text(text)
+icons = root / 'packages/encode-icons.py'
+icons.write_text(icons.read_text().replace('max_workers=64', 'max_workers=2'))
+PY
+cd "$BUILD_ROOT/source"
+# Upstream's dependency list omits this required first archive.
+bash packages/pthread_supp.sh
+make deps-real
+bash packages/inkscape.sh
+test -s build/harness/inkscape.wasm
+test -s build/harness/inkscape.data
+test -s build/harness/inkscape.js
+mkdir -p "$REPO_ROOT/browser-build-artifact"
+cp -R build/harness/. "$REPO_ROOT/browser-build-artifact/"
+cp build/manifest.txt "$REPO_ROOT/browser-build-artifact/"
+cp build/src/inkscape-1.4.4/COPYING "$REPO_ROOT/browser-build-artifact/"
+printf '%s\n' "https://github.com/JakeTrock/inkscape-wasm/tree/$SOURCE_SHA" > "$REPO_ROOT/browser-build-artifact/SOURCE.txt"
+(cd "$REPO_ROOT/browser-build-artifact" && sha256sum ./* > SHA256SUMS)
