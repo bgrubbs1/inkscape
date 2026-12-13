@@ -48,4 +48,6 @@ page = page.replace('</body>', '''<footer id="copilot-bar" style="position:fixed
 html.write_text(page)
 shutil.copyfile(repo / 'native/copilot-bridge.mjs', target / 'copilot-bridge.mjs')
 shutil.copytree(repo / 'native/samples', target / 'samples', dirs_exist_ok=True)
+shutil.copyfile(repo / 'vscode-extension/COPYING', target / 'LICENSE')
+shutil.copyfile(repo / 'native/THIRD-PARTY.md', target / 'THIRD-PARTY.md')
 print('Integrated explicit Copilot connection and durable project storage callbacks')
