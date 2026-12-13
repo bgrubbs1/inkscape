@@ -31,6 +31,10 @@ for file in (root / 'packages').glob('*.sh'):
     file.write_text(text)
 icons = root / 'packages/encode-icons.py'
 icons.write_text(icons.read_text().replace('max_workers=64', 'max_workers=2'))
+pixbuf = root / 'packages/gdk-pixbuf.sh'
+pixbuf.write_text(pixbuf.read_text().replace(
+    '-j 2 gdk-pixbuf/libgdk_pixbuf-2.0.a',
+    '-j 2 subprojects/libjpeg-turbo-2.1.2/libjpeg.a gdk-pixbuf/libgdk_pixbuf-2.0.a'))
 PY
 cd "$BUILD_ROOT/source"
 # Upstream's dependency list omits this required first archive.
