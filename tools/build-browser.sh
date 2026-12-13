@@ -34,6 +34,7 @@ icons.write_text(icons.read_text().replace('max_workers=64', 'max_workers=2'))
 PY
 cd "$BUILD_ROOT/source"
 # Upstream's dependency list omits this required first archive.
+mkdir -p build/sysroot/lib
 bash packages/pthread_supp.sh
 make deps-real
 bash packages/inkscape.sh
