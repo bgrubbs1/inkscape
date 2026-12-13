@@ -43,6 +43,26 @@ translations = '''ninja -C "$BUILD/gdk-pixbuf" -t targets all | sed -n 's|^\\(po
 '''
 if translations not in text:
     pixbuf.write_text(text.replace(install, translations + install))
+# The later clean-boot patch repeats five interface-signature hunks already
+# applied by iface-init-signatures.patch. Keep its distinct runtime fixes.
+patch = root / 'patches/gtk3/clean-boot-emscripten.patch'
+sections = re.split(r'(?=^--- a/)', patch.read_text(), flags=re.M)
+removed = 0
+result = []
+for section in sections:
+    if section.startswith(('--- a/gtk/gtksettings.c\n', '--- a/gtk/gtkdialog.c\n')):
+        parts = re.split(r'(?=^@@ )', section, flags=re.M)
+        keep = [parts[0]]
+        for hunk in parts[1:]:
+            if 'iface_data' in hunk:
+                removed += 1
+            else:
+                keep.append(hunk)
+        section = ''.join(keep)
+    result.append(section)
+if removed not in (0, 5):
+    raise RuntimeError(f'Expected five duplicate GTK interface hunks, found {removed}')
+patch.write_text(''.join(result))
 PY
 cd "$BUILD_ROOT/source"
 # Upstream's dependency list omits this required first archive.
