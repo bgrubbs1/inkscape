@@ -34,6 +34,11 @@ vm.runInNewContext(fs.readFileSync(`${__dirname}/extension.js`, 'utf8'), {
 extension.exports.activate({ subscriptions: [] });
 open(); open(); assert.equal(createCount, 1); assert.equal(revealCount, 1);
 assert.equal(tools.size, 7);
+const manifest=JSON.parse(fs.readFileSync(`${__dirname}/package.json`));
+for(const name of ['browser_inkscape_save','browser_inkscape_open']) {
+ const pattern=manifest.contributes.languageModelTools.find(t=>t.name===name).inputSchema.properties.name.pattern;
+ assert(new RegExp(pattern).test('photo-test.svg')); assert(!new RegExp(pattern).test('photo-test.blend'));
+}
 const script = html.match(/<script nonce="[^"]+">([\s\S]*?)<\/script>/)[1];
 const channel = script.match(/const channel = '([^']+)'/)[1];
 const forwarded = [], childMessages = [], source = { postMessage: (...args) => childMessages.push(args) };

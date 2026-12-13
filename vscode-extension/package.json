@@ -91,7 +91,7 @@
         "toolReferenceName": "browserInkscapeProjects",
         "displayName": "List Browser Inkscape Projects",
         "userDescription": "List Browser Inkscape Projects",
-        "modelDescription": "List .blend projects saved in this browser origin. These are browser files, not repository or Codespace files.",
+        "modelDescription": "List SVG projects saved in this browser origin. These are browser files, not repository or Codespace files.",
         "canBeReferencedInPrompt": true,
         "icon": "$(preview)",
         "when": "inkscapeBrowser.connected",
@@ -115,7 +115,7 @@
           "properties": {
             "name": {
               "type": "string",
-              "pattern": "^[A-Za-z0-9][A-Za-z0-9 _.-]{0,79}\\.blend$",
+              "pattern": "^[A-Za-z0-9][A-Za-z0-9 _.-]{0,79}\\.svg$",
               "description": "Project file name ending in .svg, without folders."
             },
             "overwrite": {
@@ -143,7 +143,7 @@
           "properties": {
             "name": {
               "type": "string",
-              "pattern": "^[A-Za-z0-9][A-Za-z0-9 _.-]{0,79}\\.blend$",
+              "pattern": "^[A-Za-z0-9][A-Za-z0-9 _.-]{0,79}\\.svg$",
               "description": "Project file name ending in .svg, without folders."
             }
           },
