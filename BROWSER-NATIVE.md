@@ -1,29 +1,13 @@
 # Inkscape browser build
 
-This branch builds a candidate native WebAssembly runtime. It has **not yet
-passed our browser or Copilot acceptance tests**. The existing Pages entry
-still opens the earlier streamed session; this build does not replace it.
+Inkscape 1.4.4 and GTK are compiled to WebAssembly using the pinned [JakeTrock browser port](https://github.com/JakeTrock/inkscape-wasm/tree/66d650d438d2a42e3aa2dd865ec5c729749acce6). GTK Broadway transports drawing and input in memory inside the application module. There is no remote application host or desktop stream.
 
-The candidate uses Inkscape 1.4.4 and the GTK Broadway in-module port from
-[JakeTrock/inkscape-wasm](https://github.com/JakeTrock/inkscape-wasm/tree/66d650d438d2a42e3aa2dd865ec5c729749acce6).
-Unlike remote desktop streaming, that port compiles the application and GTK
-into WebAssembly. Its repository contains build scripts and patches but no
-published runtime binary, so the runtime must first be compiled and tested.
+The [successful build](https://github.com/bgrubbs1/inkscape/actions/runs/49129600332) used Emscripten 6.0.6 and the source changes at `32d5ab1`. Original artifact checksums passed. Exact compiled file fingerprints are in [build.json](native/verification/build.json); source versions are in `native/manifest.txt`. The compiled runtime is included in `native/` so opening the published site needs no local build.
 
-Run **Build browser Inkscape** on this branch. The manual workflow uses a
-standard public GitHub Actions runner, two compiler jobs, and a four-hour
-timeout. It uploads a candidate and diagnostics with a three-day retention;
-it does not deploy or automatically overwrite the existing website.
+The real native GUI, official personal Copilot photo import and native actions, editable SVG creation, actual window screenshots, save/change/reopen and full browser reload persistence passed the named tests in [browser-status.json](native/verification/browser-status.json). This establishes those paths only, not complete runtime parity or production readiness.
 
-Local Linux usage: `EMSDK_DIR=/opt/emsdk bash tools/build-browser.sh`.
+Local Linux build usage: `EMSDK_DIR=/opt/emsdk bash tools/build-browser.sh`.
 
-The wrapper retains the upstream source pin, includes Inkscape's license,
-and produces checksums. Its build changes remove the author's machine-specific
-SDK path, limit compiler concurrency, and build the required pthread supplement
-before the other libraries. Dependency versions remain those in the pinned
-port. No runtime parity, reproducibility, or production-readiness is claimed.
+The manual **Build browser Inkscape** workflow uses a standard public GitHub Actions runner, two compiler jobs and a four-hour timeout. It uploads a candidate and diagnostics with three-day retention. It does not automatically replace the published runtime. The wrapper retains the upstream source pin, licenses and checksums, removes machine-specific SDK paths and builds dependencies in order. Browser bridge integration is in `tools/integrate-browser.py`.
 
-Acceptance requires the real GUI, approved Copilot edits and actual image
-results, SVG save/reopen, and persistence after a full browser reload. Python
-extensions, PDF import, printing and other desktop integrations are excluded
-from the upstream port and must not be advertised as supported.
+Python extensions, PDF import, printing and desktop integrations are excluded by the upstream port. Review the pinned source and licenses before redistributing a modified binary. No phone, dimensional accuracy, cross-device storage synchronization or full feature parity claim is made.
