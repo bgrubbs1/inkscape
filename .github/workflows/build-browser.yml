@@ -12,7 +12,7 @@ concurrency:
 jobs:
   browser:
     runs-on: ubuntu-24.04
-    container: debian:unstable-slim
+    container: debian:trixie-slim
     timeout-minutes: 240
     env:
       EMSDK_DIR: /opt/emsdk
