@@ -36,7 +36,13 @@ cd "$BUILD_ROOT/source"
 # Upstream's dependency list omits this required first archive.
 mkdir -p build/sysroot/lib
 bash packages/pthread_supp.sh
-make deps-real
+# Cairo requires GLib; GLib requires PCRE2 and libffi. The port's Makefile
+# assumes these are already cached and otherwise builds incompatible fallbacks.
+for package in zlib libpng freetype expat fontconfig pixman fribidi harfbuzz \
+  pcre2 libffi glib cairo pango gdk-pixbuf atk gtk3 sigcpp glibmm cairomm \
+  pangomm atkmm gtkmm libxml2 libxslt gsl dconv lcms2 boost libgc potrace lib2geom; do
+  bash "packages/$package.sh"
+done
 bash packages/inkscape.sh
 test -s build/harness/inkscape.wasm
 test -s build/harness/inkscape.data
