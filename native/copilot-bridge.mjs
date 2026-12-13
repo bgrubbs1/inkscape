@@ -1,7 +1,7 @@
 // Usage: installInkscapeBridge(window, document).start(adapter) after native startup.
 const EDITOR_ORIGIN = /^https:\/\/[a-z0-9]+\.assets\.github\.dev$/;
 const ID = /^[a-f0-9-]{36}$/;
-const OPS = new Set(['inspect', 'screenshot', 'actions', 'svg', 'projects', 'save', 'open']);
+const OPS = new Set(['inspect', 'screenshot', 'actions', 'svg', 'projects', 'save', 'open', 'import']);
 
 export function installInkscapeBridge(win, doc) {
   const button = doc.getElementById('connect-copilot');
@@ -93,7 +93,7 @@ export function validateSVG(svg, Parser) {
   return tree;
 }
 
-export function createInkscapeAdapter({win, doc, module:m, ready, sync, setCurrent}) {
+export function createInkscapeAdapter({win, doc, module:m, ready, sync, setCurrent, fetchImage = (...args) => win.fetch(...args)}) {
   let capturing = 0;
   const originalExport = win.__on_wasm_export;
   win.__on_wasm_export = name => {if (!capturing) originalExport?.(name);};
@@ -143,6 +143,18 @@ export function createInkscapeAdapter({win, doc, module:m, ready, sync, setCurre
   }
   return {async request(operation,input) {
     await ready;
+    if (operation === 'import') {
+      if(input.name!=='public-duck.jpg')throw Error('Unknown public sample.');
+      const response=await fetchImage(new URL('./samples/public-duck.jpg',import.meta.url),{credentials:'omit',redirect:'error',signal:AbortSignal.timeout(20000)});
+      if(!response.ok)throw Error('Public sample download failed: '+response.status);
+      const bytes=new Uint8Array(await response.arrayBuffer());
+      const sha256=[...new Uint8Array(await win.crypto.subtle.digest('SHA-256',bytes))].map(v=>v.toString(16).padStart(2,'0')).join('');
+      if(sha256!=='d5a4bf466265ad6abed79a622bb2db634920250bfcd647c3e0aa26f82e2af423')throw Error('Public sample checksum mismatch.');
+      let binary='';for(const value of bytes)binary+=String.fromCharCode(value);
+      const svg=`<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="693" viewBox="0 0 1024 693"><image id="Public_Duck_Photo" width="1024" height="693" href="data:image/jpeg;base64,${win.btoa(binary)}"/></svg>`;
+      const file='/tmp/copilot-public-photo.svg';m.FS.writeFile(file,svg);actions(`file-open:${file}`);setCurrent(null,false);
+      return {name:input.name,bytes:bytes.length,sha256,document:await snapshot()};
+    }
     if (operation === 'inspect') return snapshot();
     if (operation === 'screenshot') return screenshot();
     if (operation === 'projects') return {projects:m.FS.readdir(PROJECTS).filter(name => NAME.test(name)).slice(0,200).map(name=>({name,bytes:m.FS.stat(projectPath(name)).size}))};

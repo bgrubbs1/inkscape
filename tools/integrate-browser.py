@@ -47,4 +47,5 @@ page = page.replace('</body>', '''<footer id="copilot-bar" style="position:fixed
 </body>''')
 html.write_text(page)
 shutil.copyfile(repo / 'native/copilot-bridge.mjs', target / 'copilot-bridge.mjs')
+shutil.copytree(repo / 'native/samples', target / 'samples', dirs_exist_ok=True)
 print('Integrated explicit Copilot connection and durable project storage callbacks')

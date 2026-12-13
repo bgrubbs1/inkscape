@@ -110,6 +110,7 @@ function activate(context) {
     browser_inkscape_projects: ['projects', 'List saved browser projects'],
     browser_inkscape_save: ['save', 'Save browser Inkscape project'],
     browser_inkscape_open: ['open', 'Open browser Inkscape project'],
+    browser_inkscape_import: ['import', 'Import public photo in browser Inkscape'],
   };
   for (const [name, [operation, title]] of Object.entries(operations)) {
     context.subscriptions.push(vscode.lm.registerTool(name, {
@@ -118,6 +119,7 @@ function activate(context) {
         const message = new vscode.MarkdownString();
         if (operation === 'actions') message.appendText('Run these actions in the connected browser Inkscape document?').appendCodeblock(input.actions || '', 'text');
         else if (operation === 'svg') message.appendText('Replace the current document with this SVG? Save unsaved changes first.').appendCodeblock(input.svg || '', 'xml');
+        else if (operation === 'import') message.appendText(`Open public sample ${input.name} as a new embedded-image SVG? Unsaved document changes can be replaced.`);
         else if (operation === 'open') message.appendText(`Open ${input.name}? Unsaved document changes will be replaced.`);
         else if (operation === 'save') message.appendText(`Save ${input.name} in this browser's project storage?${input.overwrite ? ' Overwrite is explicitly enabled.' : ''}`);
         else if (operation === 'screenshot') message.appendText('Send an image of the Inkscape canvas to your personal Copilot chat?');

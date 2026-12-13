@@ -175,6 +175,31 @@
           ],
           "additionalProperties": false
         }
+      },
+      {
+        "name": "browser_inkscape_import",
+        "toolReferenceName": "browserInkscapeImport",
+        "displayName": "Import Public Photo in Browser Inkscape",
+        "userDescription": "Import a public sample photo",
+        "modelDescription": "Open the exact published public duck photo as an embedded image in a new SVG, verifying JPEG SHA256 before opening. No base64 transcription by the model. Supports public-duck.jpg only. Existing unsaved document changes can be replaced; preserve important work first.",
+        "canBeReferencedInPrompt": true,
+        "icon": "$(file-media)",
+        "when": "inkscapeBrowser.connected",
+        "inputSchema": {
+          "type": "object",
+          "properties": {
+            "name": {
+              "type": "string",
+              "enum": [
+                "public-duck.jpg"
+              ]
+            }
+          },
+          "required": [
+            "name"
+          ],
+          "additionalProperties": false
+        }
       }
     ]
   },
