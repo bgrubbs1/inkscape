@@ -39,6 +39,23 @@ text = text.replace('/home/jake/reversing/inkscape/build/sysroot', '$prefix')
 xml.write_text(text)
 potrace = root / 'packages/potrace.sh'
 potrace.write_text(potrace.read_text().replace('https://potrace.sourceforge.net/download/potrace-$VER.tar.gz', 'https://potrace.sourceforge.net/download/$VER/potrace-$VER.tar.gz'))
+# App-only exports/preload flags must not contaminate CMake's dependency
+# link probes. The port's global flags force bridge symbols into iconv's
+# tiny test executable before GLib/GTK dependencies have been linked.
+inkscape = root / 'packages/inkscape.sh'
+text = inkscape.read_text().replace('-DCMAKE_EXE_LINKER_FLAGS=', '-DBROWSER_LINK_OPTIONS=')
+marker = '# bridge + in-module daemon objects'
+scoped = r'''cat >> "$SRC/inkscape-1.4.4/CMakeLists.txt" <<'CMAKE'
+if(EMSCRIPTEN AND BROWSER_LINK_OPTIONS)
+  separate_arguments(_browser_link_options NATIVE_COMMAND "${BROWSER_LINK_OPTIONS}")
+  target_link_options(inkscape PRIVATE ${_browser_link_options})
+endif()
+CMAKE
+
+'''
+if scoped not in text:
+    text = text.replace(marker, scoped + marker)
+inkscape.write_text(text)
 dconv = root / 'packages/dconv.sh'
 text = dconv.read_text().replace('extract_auto "double-conversion-$VER.tar.gz"', 'extract_auto "v$VER.tar.gz"')
 # Its CMake install provides CMake metadata, but the port consumes pkg-config.
@@ -108,6 +125,7 @@ for package in zlib libpng freetype expat fontconfig pixman fribidi harfbuzz \
   pangomm atkmm gtkmm libxml2 libxslt gsl dconv lcms2 boost libgc potrace lib2geom; do
   bash "packages/$package.sh"
 done
+trap 'if [ -f build/inkscape/CMakeFiles/CMakeConfigureLog.yaml ]; then cp build/inkscape/CMakeFiles/CMakeConfigureLog.yaml build/logs/inkscape-cmake-configure.yaml; fi' EXIT
 bash packages/inkscape.sh
 test -s build/harness/inkscape.wasm
 test -s build/harness/inkscape.data
