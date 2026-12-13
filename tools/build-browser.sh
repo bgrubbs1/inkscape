@@ -33,6 +33,10 @@ for file in (root / 'packages').glob('*.sh'):
     file.write_text(text)
 icons = root / 'packages/encode-icons.py'
 icons.write_text(icons.read_text().replace('max_workers=64', 'max_workers=2'))
+xml = root / 'packages/libxml2.sh'
+text = xml.read_text().replace('#!/bin/sh\ncase "$1" in', '#!/bin/sh\nprefix=$(CDPATH= cd -- "$(dirname -- "$0")/.." && pwd)\ncase "$1" in')
+text = text.replace('/home/jake/reversing/inkscape/build/sysroot', '$prefix')
+xml.write_text(text)
 pixbuf = root / 'packages/gdk-pixbuf.sh'
 pixbuf.write_text(pixbuf.read_text().replace(
     '-j 2 gdk-pixbuf/libgdk_pixbuf-2.0.a',
