@@ -2753,11 +2753,11 @@ function start()
 
     var w, h;
     w = window.innerWidth;
-    h = window.innerHeight;
+    h = Math.max(1, window.innerHeight - 30); // Reserve the connection bar.
     window.onresize = function(ev) {
 	var w, h;
 	w = window.innerWidth;
-	h = window.innerHeight;
+	h = Math.max(1, window.innerHeight - 30); // Reserve the connection bar.
 	sendInput ("d", [w, h]);
     };
     sendInput ("d", [w, h]);

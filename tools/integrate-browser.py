@@ -2,6 +2,8 @@
 """Usage: python3 tools/integrate-browser.py browser-build-artifact"""
 from pathlib import Path
 import shutil
+import hashlib
+import re
 import sys
 
 target = Path(sys.argv[1])
@@ -38,6 +40,16 @@ fsLoaded.then(() => {
 loader.write_text(text)
 html = target / 'index.html'
 page = html.read_text().replace('<title>Inkscape WASM</title>', '<title>Inkscape | Browser Editor</title>')
+# Tell GTK the usable height, keeping its own status bar above our controls.
+broadway = target / 'broadway.js'
+client = broadway.read_text()
+if client.count('h = window.innerHeight;') != 2:
+    raise RuntimeError('Pinned Broadway viewport code changed')
+client = client.replace('h = window.innerHeight;', 'h = Math.max(1, window.innerHeight - 30); // Reserve the connection bar.')
+broadway.write_text(client)
+version = hashlib.sha256(broadway.read_bytes()).hexdigest()[:12]
+page = re.sub(r'src="broadway.js\?v=[^"]+"', f'src="broadway.js?v={version}"', page)
+
 if page.count('</body>') != 1:
     raise RuntimeError('Pinned HTML changed')
 page = page.replace('</body>', '''<footer id="copilot-bar" style="position:fixed;bottom:0;left:0;right:0;height:30px;z-index:2147483647;display:flex;align-items:center;gap:12px;padding:0 10px;background:#23272d;color:#eee;font:12px system-ui">
