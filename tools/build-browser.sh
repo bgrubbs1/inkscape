@@ -24,6 +24,8 @@ common = root / 'packages/common.sh'
 text = common.read_text()
 text = text.replace('EMSDK_DIR="/data/jake/reversing/toki/emsdk"', ': "${EMSDK_DIR:?Set EMSDK_DIR}"')
 text = text.replace('EMSDK_DIR', 'INKSCAPE_SDK_ROOT')
+text = text.replace("c = 'emcc'", "c = ['ccache', 'emcc']")
+text = text.replace("cpp = 'em++'", "cpp = ['ccache', 'em++']")
 common.write_text(text)
 # The upstream author's 64-way build exceeds the standard runner's memory.
 for file in (root / 'packages').glob('*.sh'):
@@ -35,6 +37,12 @@ pixbuf = root / 'packages/gdk-pixbuf.sh'
 pixbuf.write_text(pixbuf.read_text().replace(
     '-j 2 gdk-pixbuf/libgdk_pixbuf-2.0.a',
     '-j 2 subprojects/libjpeg-turbo-2.1.2/libjpeg.a gdk-pixbuf/libgdk_pixbuf-2.0.a'))
+text = pixbuf.read_text()
+install = 'meson install -C "$BUILD/gdk-pixbuf" --no-rebuild'
+translations = '''ninja -C "$BUILD/gdk-pixbuf" -t targets all | sed -n 's|^\\(po/.*\\.mo\\): .*|\\1|p' | xargs -r ninja -C "$BUILD/gdk-pixbuf" -j 2
+'''
+if translations not in text:
+    pixbuf.write_text(text.replace(install, translations + install))
 PY
 cd "$BUILD_ROOT/source"
 # Upstream's dependency list omits this required first archive.
