@@ -1,6 +1,9 @@
 name: Build browser Inkscape
 on:
   workflow_dispatch:
+  push:
+    branches: [codex/browser-editor]
+    paths: [tools/build-browser.sh, .github/workflows/build-browser.yml]
 permissions:
   contents: read
 concurrency:
