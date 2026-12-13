@@ -6,6 +6,9 @@ BUILD_ROOT="$REPO_ROOT/.browser-build"
 SOURCE_SHA=66d650d438d2a42e3aa2dd865ec5c729749acce6
 : "${EMSDK_DIR:?Set EMSDK_DIR to an Emscripten 6.0.6 SDK checkout}"
 export EMSDK_DIR
+# emsdk's environment construction can remove legacy EMSDK_* variables.
+INKSCAPE_SDK_ROOT="$EMSDK_DIR"
+export INKSCAPE_SDK_ROOT
 mkdir -p "$BUILD_ROOT"
 if [ ! -f "$BUILD_ROOT/source.sha" ]; then
   curl --fail --location --retry 2 "https://api.github.com/repos/JakeTrock/inkscape-wasm/tarball/$SOURCE_SHA" -o "$BUILD_ROOT/source.tar.gz"
@@ -20,6 +23,7 @@ root = pathlib.Path(sys.argv[1])
 common = root / 'packages/common.sh'
 text = common.read_text()
 text = text.replace('EMSDK_DIR="/data/jake/reversing/toki/emsdk"', ': "${EMSDK_DIR:?Set EMSDK_DIR}"')
+text = text.replace('EMSDK_DIR', 'INKSCAPE_SDK_ROOT')
 common.write_text(text)
 # The upstream author's 64-way build exceeds the standard runner's memory.
 for file in (root / 'packages').glob('*.sh'):
